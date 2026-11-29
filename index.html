@@ -1,0 +1,1391 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Английская пунктуация для русскоязычных: точка, запятая, кавычки, даты и числа. Гайд Dias English с примерами, озвучкой и упражнениями.">
+<meta property="og:title" content="Пунктуация в английском: запятые, точки и кавычки">
+<meta property="og:description" content="Английская пунктуация для русскоязычных: точка, запятая, кавычки, даты и числа. Гайд Dias English с примерами, озвучкой и упражнениями.">
+<meta name="theme-color" content="#3A80EC">
+<link rel="icon" href="media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/oswald-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 200 700; font-display: swap; src: url(assets/fonts/oswald-cyrillic.woff2) format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 200 700; font-display: swap; src: url(assets/fonts/oswald-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
+
+<title>Пунктуация в английском: запятые, точки и кавычки | Dias English</title>
+<style>
+:root{
+  --bg:#FDFDFD; --soft:#F3F6FA; --card:#fff; --ink:#15181E; --ink2:#454B56; --mute:#868C97; --line:#E5E9F0;
+  --blue:#3A80EC; --blue-d:#2766C9; --blue-l:#EAF2FE; --navy:#1C5A93;
+  --red:#E62B4C; --red-d:#C61F3D; --peach:#F9C6A4; --peach-l:#FDEADC;
+  --der:#2766C9; --die:#E62B4C; --das:#139A63; --case:#B4561E;
+  --r:18px; --R:28px; --gut:16px; --max:1180px;
+  --sh:0 10px 30px rgba(22,44,84,.08); --sh2:0 16px 40px rgba(22,44,84,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+main{overflow-x:clip;position:relative}
+img,video,svg{max-width:100%}
+a{color:var(--blue-d);text-decoration:none;transition:color .2s}
+a:hover{color:var(--red)}
+button{font:inherit;color:inherit;cursor:pointer}
+[lang=de]{hyphens:manual;-webkit-hyphens:manual}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut);position:relative}
+@media(min-width:834px){:root{--gut:32px} body{font-size:18px}}
+section{padding:64px 0;position:relative}
+@media(min-width:834px){section{padding:96px 0}}
+.ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* decor rings like the reference */
+.rings{position:absolute;pointer-events:none;border-radius:50%;border:34px solid #F1F3F6;z-index:0}
+.rings::after{content:"";position:absolute;inset:40px;border-radius:50%;border:24px solid #F4F6F8}
+.r1{width:420px;height:420px;right:-210px;top:40px}
+.r2{width:300px;height:300px;left:-170px;bottom:30px}
+section>.wrap{z-index:1}
+
+/* type */
+h1,h2,h3{margin:0;text-transform:none;font-weight:400}
+.h2{font:300 clamp(34px,8.2vw,74px)/1.04 Oswald,sans-serif;color:var(--navy);letter-spacing:.005em;text-align:center;margin-bottom:14px}
+.h2 .wd{display:inline-block}
+.h2 b{font-weight:600;color:var(--blue)}
+.lede{color:var(--ink2);max-width:760px;margin:0 auto 34px;text-align:center;font-size:clamp(17px,2.1vw,20px)}
+.h3{font:600 clamp(22px,3.4vw,30px)/1.15 Oswald,sans-serif;color:var(--ink);margin-bottom:8px}
+.t-blue{color:var(--blue)} .t-red{color:var(--red)}
+.big{font:600 clamp(22px,3vw,28px)/1.25 Onest;letter-spacing:-.01em}
+p{margin:0 0 12px}
+.center{text-align:center}
+.mt{margin-top:28px}
+
+/* articles & cases: same colours on the whole page */
+.der{color:var(--der);font-weight:700}
+.die{color:var(--die);font-weight:700}
+.das{color:var(--das);font-weight:700}
+.cs{background:var(--peach-l);color:var(--case);font-weight:700;border-radius:4px;padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.de{font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 30px}
+.legend span{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:15px;background:#fff}
+.legend i{width:11px;height:11px;border-radius:50%;display:inline-block}
+
+/* buttons, pills */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 14px/1 Onest;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 8px 18px rgba(198,31,61,.18);transition:background .2s,scale .2s,box-shadow .2s;text-align:center}
+.btn:hover{background:var(--red-d);color:#fff;scale:1.03;box-shadow:0 12px 24px rgba(198,31,61,.24)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue-d);background:var(--blue-l)}
+.btn.white{background:#fff;color:var(--blue-d);box-shadow:none}
+.btn.white:hover{background:var(--peach-l);color:var(--red-d)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:12px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-size:15px;line-height:1;transition:border-color .2s,background .2s,color .2s}
+.pill:hover{border-color:var(--blue);background:var(--blue-l);color:var(--blue-d)}
+.pill.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.say{width:38px;height:38px;border-radius:50%;border:0;background:var(--blue-l);color:var(--blue-d);display:inline-grid;place-items:center;flex:none;transition:background .2s,color .2s,scale .2s;vertical-align:middle}
+.say:hover{background:var(--blue);color:#fff;scale:1.08}
+.say.talk{background:var(--red);color:#fff}
+.say .ic{width:18px;height:18px}
+.nosay .say{display:none}
+
+/* cards */
+.card{background:var(--card);border:1px solid #EDF0F5;border-radius:var(--r);box-shadow:var(--sh);padding:22px;transition:translate .25s,box-shadow .25s,border-color .25s;position:relative}
+.card:hover{translate:0 -4px;box-shadow:var(--sh2);border-color:#DCE6F5}
+.blue-panel{background:var(--blue);color:#fff;border-radius:var(--R);padding:28px var(--gut);position:relative;overflow:hidden}
+@media(min-width:834px){.blue-panel{padding:44px}}
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.g2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:834px){.g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:640px) and (max-width:833px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+.icirc{width:76px;height:76px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;margin:0 auto 14px;position:relative;box-shadow:inset 0 -6px 0 rgba(0,0,0,.08)}
+.icirc .ic{width:34px;height:34px;stroke-width:1.8}
+.icirc.red{background:var(--red)}
+.icirc.peach{background:var(--peach);color:var(--red-d)}
+.icirc em{position:absolute;top:-4px;right:-4px;min-width:26px;height:26px;border-radius:13px;background:var(--red);color:#fff;font:600 13px/26px Onest;font-style:normal;text-align:center;padding:0 6px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:inline-grid;place-items:center;font:500 16px/1 Oswald;flex:none}
+
+/* example row */
+.ex{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.ex:first-of-type{border-top:0}
+.ex .tx{flex:1;min-width:0}
+.ex .d{font-weight:600;display:block}
+.ex .r{color:var(--mute);font-size:15px;display:block}
+.ex .r i{font-style:normal;color:var(--ink2)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(253,253,253,.96);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font:600 18px/1 Oswald;letter-spacing:.02em}
+.logo img{width:30px;height:30px;border-radius:8px}
+.logo:hover{color:var(--blue-d)}
+.top .sp{flex:1}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0)}
+.toc{position:relative}
+.top .pill,.top .btn,.logo{white-space:nowrap}
+@media(max-width:520px){.toc .lbl,.logo .dt{display:none}.toc summary{width:42px;padding:0}.top .btn.sm{padding:0 14px;font-size:11px;letter-spacing:.05em}.path{grid-template-columns:1fr}}
+.toc summary{list-style:none;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+.toc .menu{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh2);padding:8px;width:min(300px,86vw);display:grid}
+.toc .menu a{padding:10px 12px;border-radius:10px;color:var(--ink);display:flex;gap:10px;align-items:center;font-size:15px}
+.toc .menu a:hover{background:var(--blue-l);color:var(--blue-d)}
+.toc .menu a .num{width:26px;height:26px;font-size:13px}
+.toc .menu a.cur{color:var(--blue-d)}
+
+/* hero */
+.hero{padding:22px 0 40px}
+.hero-box{background:var(--blue);border-radius:var(--R);color:#fff;padding:30px 20px 24px;position:relative;overflow:hidden;display:grid;gap:24px}
+@media(min-width:834px){.hero-box{grid-template-columns:1.15fr .85fr;padding:56px 48px;align-items:center}}
+.hero h1{font:700 clamp(40px,10.5vw,92px)/.98 Oswald,sans-serif;letter-spacing:-.005em}
+.hero h1 .pc{color:var(--peach);display:block}
+.hero h1 .wd{display:inline-block}
+.hero .sub{display:flex;gap:12px;align-items:flex-start;margin:20px 0 26px;font-size:clamp(17px,2vw,20px);max-width:560px}
+.hero .sub .ic{width:24px;height:24px;color:var(--peach);margin-top:3px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.meta span{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);font-size:14px}
+.hero .ring2{position:absolute;width:520px;height:520px;border-radius:50%;border:2px solid rgba(255,255,255,.18);right:-220px;top:-160px;pointer-events:none}
+.hero .ring3{position:absolute;width:340px;height:340px;border-radius:50%;border:2px solid rgba(255,255,255,.14);right:-120px;bottom:-200px;pointer-events:none}
+/* termin card in hero */
+.termin{background:#fff;color:var(--ink);border-radius:24px;padding:18px;box-shadow:0 24px 50px rgba(10,30,70,.25);max-width:380px;justify-self:center;width:100%;position:relative;z-index:1;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+.termin .th{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.termin .th .icirc{width:46px;height:46px;margin:0}
+.termin .th .icirc .ic{width:22px;height:22px}
+.termin .th b{display:block;font:600 17px/1.2 Onest}
+.termin .th small{color:var(--mute);font-size:13px}
+.bub{margin:12px 0 0;padding:12px 14px;border-radius:16px 16px 16px 4px;background:var(--soft);font-size:15px;display:flex;gap:10px;align-items:center}
+.bub.me{border-radius:16px 16px 4px 16px;background:var(--blue-l);margin-left:28px}
+.bub .tx{flex:1}
+.bub small{display:block;color:var(--mute);font-size:13px}
+.termin .tag{position:absolute;left:-12px;top:-14px;background:var(--red);color:#fff;border-radius:999px;padding:8px 14px;font:600 13px/1 Onest;rotate:-6deg}
+.termin .tag2{position:absolute;right:-10px;bottom:-14px;background:var(--peach);color:var(--red-d);border-radius:999px;padding:8px 14px;font:600 13px/1 Onest;rotate:5deg}
+
+/* story cards */
+.story .card{padding:24px}
+.story .card .icirc{margin:0 0 14px}
+.story .card p{font-size:16px}
+.story .q{font:600 18px/1.3 Onest;color:var(--blue-d)}
+.punch{max-width:760px;margin:30px auto 0;text-align:center;font:500 clamp(20px,2.6vw,26px)/1.3 Onest}
+
+/* route */
+.route-row{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 12px;position:relative}
+@media(min-width:640px){.route-row{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1000px){.route-row{grid-template-columns:repeat(5,1fr)}}
+.stop{display:block;text-align:center;color:var(--ink);padding:10px 6px;border-radius:16px;transition:background .2s,color .2s}
+.stop:hover{background:var(--blue-l);color:var(--blue-d)}
+.stop .ring{width:84px;height:84px;margin:0 auto 10px;border-radius:50%;background:#fff;box-shadow:var(--sh);display:grid;place-items:center;position:relative;color:var(--blue)}
+.stop .ring .ic{width:32px;height:32px;stroke-width:1.7}
+.stop .num{position:absolute;top:-6px;left:-6px;width:30px;height:30px;font-size:14px}
+.stop b{display:block;font:500 16px/1.25 Onest}
+.stop small{color:var(--mute);font-size:13px}
+.rtline{height:4px;background:var(--line);border-radius:4px;margin:30px auto 0;max-width:720px;overflow:hidden}
+.rtline i{display:block;height:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0)}
+
+/* journey (patient path) */
+.path{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:521px){.path{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:834px){.path{grid-template-columns:repeat(3,1fr);gap:22px}}
+.pstep{text-align:center;padding:22px 14px 18px}
+.pstep .icirc{width:96px;height:96px;background:#fff;color:var(--blue);box-shadow:var(--sh)}
+.pstep .icirc .ic{width:40px;height:40px;stroke-width:1.6}
+.pstep .num{position:absolute;top:10px;left:10px}
+.pstep .w{font:600 20px/1.2 Onest;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.pstep .r{color:var(--mute);font-size:15px;margin-top:4px}
+.pstep .exs{font-size:15px;color:var(--ink2);margin-top:8px}
+.pstep:hover .icirc{background:var(--blue);color:#fff}
+.pstep .icirc{transition:background .25s,color .25s}
+
+/* toggle machine wo/wohin */
+.seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:5px;gap:4px;flex-wrap:wrap;justify-content:center}
+.seg button{border:0;background:transparent;border-radius:999px;min-height:42px;padding:0 18px;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.seg button:hover{background:#fff;color:var(--blue-d)}
+.seg button.on{background:var(--blue);color:#fff}
+.flip{display:inline-flex;perspective:400px;vertical-align:baseline}
+.flip .ch{display:inline-grid;justify-items:center;transition:rotate .45s cubic-bezier(.5,1.6,.5,1);transform-style:preserve-3d;rotate:x 0deg}
+.flip .ch .a,.flip .ch .b{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .ch .b{transform:rotateX(180deg)}
+.flip.to .ch{rotate:x 180deg}
+.tok.kb{outline:3px solid var(--red);outline-offset:2px}
+.wtable{display:grid;gap:10px;max-width:860px;margin:0 auto}
+.wrow{display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;transition:border-color .2s,box-shadow .2s}
+.wrow:hover{border-color:#CFDDF3;box-shadow:var(--sh)}
+.wrow.head{background:transparent;border:0;padding:0 18px;color:var(--mute);font-size:14px}
+.wrow.head:hover{box-shadow:none}
+.wrow .ph{font:600 19px/1.3 Onest}
+.wrow .ru{color:var(--ink2);font-size:15px}
+.wrow .mg{font-size:14px;color:var(--mute)}
+@media(max-width:639px){.wrow{grid-template-columns:1fr;gap:4px}.wrow.head{display:none}}
+
+/* body map */
+.body-wrap{display:grid;gap:22px;align-items:start}
+@media(min-width:834px){.body-wrap{grid-template-columns:.9fr 1.1fr}}
+.figure{background:#fff;border-radius:var(--R);box-shadow:var(--sh);padding:18px;position:relative}
+.figure svg{display:block;margin:0 auto;width:100%;max-width:330px;height:auto}
+.figure .sil{fill:var(--blue-l);stroke:#C9DAF5;stroke-width:2}
+.hot{cursor:pointer}
+.hot circle{fill:var(--blue);stroke:#fff;stroke-width:3;transition:fill .2s,r .2s}
+.hot:hover circle,.hot.on circle{fill:var(--red)}
+.hot .pulse{fill:none;stroke:var(--blue);stroke-width:2;opacity:.5;animation:pul 2.4s ease-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pul{from{scale:.6;opacity:.7}to{scale:2;opacity:0}}
+.zone{fill:var(--red);opacity:0;transition:opacity .3s}
+.zone.on{opacity:.22}
+.bp-card{padding:24px}
+.bp-card .w{font:600 clamp(28px,4vw,40px)/1.1 Onest;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bp-card .pl{color:var(--mute);margin:6px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;min-height:40px;padding:0 15px;font-size:15px;display:inline-flex;align-items:center;gap:6px;transition:border-color .2s,background .2s,color .2s}
+.chip:hover{border-color:var(--blue);color:var(--blue-d);background:var(--blue-l)}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.note{display:flex;gap:12px;align-items:flex-start;background:var(--peach-l);border-radius:16px;padding:14px 16px;margin-top:16px;font-size:16px}
+.note .ic{width:22px;height:22px;color:var(--red);margin-top:2px}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.twin .card{padding:16px;text-align:center}
+.twin .card b{display:block;font-size:19px}
+
+/* lanes RU vs DE */
+.lanes{display:grid;gap:16px}
+@media(min-width:834px){.lanes{grid-template-columns:1fr 1fr}}
+.lane{padding:22px}
+.lane .lab{display:flex;align-items:center;gap:10px;font:600 15px/1 Onest;color:var(--mute);margin-bottom:14px}
+.lane .lab .num{width:30px;height:30px;font-size:14px}
+.sent{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:56px;position:relative}
+.tok{display:inline-flex;align-items:center;min-height:46px;padding:0 14px;border-radius:12px;background:var(--soft);font:600 19px/1 Onest;position:relative}
+.tok.v{background:var(--blue);color:#fff}
+.tok.p{background:var(--red);color:#fff}
+.tok.dat{background:var(--peach-l);color:var(--case)}
+.tok small{display:block}
+.lit{color:var(--mute);font-size:15px;margin-top:10px}
+
+/* satzklammer */
+.klammer{padding:26px 18px 22px;text-align:center}
+.ksent{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:flex-end;position:relative;padding-top:42px;min-height:110px}
+.ksent .tok{transition:background .3s,color .3s}
+.kbr{position:absolute;top:8px;height:26px;border:3px solid var(--red);border-bottom:0;border-radius:12px 12px 0 0;pointer-events:none;transition:left .5s cubic-bezier(.4,1.4,.5,1),width .5s cubic-bezier(.4,1.4,.5,1),opacity .3s}
+.kbr span{position:absolute;left:50%;top:-24px;translate:-50% 0;background:#fff;color:var(--red);font:600 13px/1 Onest;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.kctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.kru{color:var(--ink2);margin-top:12px;min-height:26px}
+@media(max-width:520px){.ksent{gap:6px}.ksent .tok{font-size:16px;padding:0 10px;min-height:42px}.klammer{padding-left:12px;padding-right:12px}}
+
+/* compound builder */
+.builder{display:grid;gap:18px;align-items:center;justify-items:center;padding:28px 18px}
+.bline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;min-height:70px}
+.blk{display:inline-flex;align-items:center;min-height:58px;padding:0 20px;border-radius:16px;font:600 clamp(20px,3.4vw,30px)/1 Onest;background:#fff;color:var(--ink);box-shadow:var(--sh)}
+.blk.a{background:var(--blue);color:#fff}
+.blk.b{background:var(--peach);color:var(--red-d)}
+.blk.res{background:#fff;border:2px solid var(--blue);color:var(--ink);min-height:68px}
+.blk.res .jn{color:var(--red)}
+.op{font:300 34px/1 Oswald;color:var(--mute)}
+.bphr{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;font-size:18px}
+
+/* seit timeline */
+.tl{position:relative;padding:34px 8px 10px}
+.tl .axis{height:4px;background:var(--line);border-radius:4px;position:relative}
+.tl .fill{position:absolute;right:0;top:0;height:100%;background:var(--blue);border-radius:4px;transition:width .6s cubic-bezier(.4,1.3,.5,1);width:20%}
+.tl .now{position:absolute;right:-6px;top:-34px;font:600 14px/1 Onest;color:var(--red);display:flex;flex-direction:column;align-items:center;gap:8px}
+.tl .now i{width:14px;height:14px;border-radius:50%;background:var(--red);display:block}
+.tl .start{position:absolute;top:-8px;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--blue);transition:right .6s cubic-bezier(.4,1.3,.5,1);right:20%;translate:50% 0}
+.tl-out{margin-top:30px;text-align:center}
+.tl-out .phr{font:600 clamp(20px,3.4vw,30px)/1.3 Onest;display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+
+/* flip cards */
+.fcards{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:834px){.fcards{grid-template-columns:repeat(4,1fr)}}
+.fcard{perspective:900px;min-height:170px;border:0;background:none;padding:0;text-align:center}
+.fcard .in{position:relative;display:block;width:100%;height:100%;min-height:170px;transition:rotate .6s cubic-bezier(.4,1.3,.5,1);transform-style:preserve-3d}
+.fcard.on .in{rotate:y 180deg}
+.fcard .fa,.fcard .fb{position:absolute;inset:0;border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fcard .fa{background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
+.fcard .fa .ic{width:30px;height:30px;color:var(--blue)}
+.fcard .fa b{font-size:17px;line-height:1.25}
+.fcard .fa small{color:var(--mute);font-size:13px}
+.fcard .fb{background:var(--blue);color:#fff;transform:rotateY(180deg)}
+.fcard .fb b{font-size:18px;line-height:1.3}
+.fcard .fb small{opacity:.85;font-size:13px}
+.fcard:hover .fa{border-color:var(--blue)}
+
+/* pills table of symptoms */
+.symp{display:grid;gap:10px}
+@media(min-width:834px){.symp{grid-template-columns:1fr 1fr}}
+
+/* beipackzettel */
+.bz{display:grid;gap:18px}
+@media(min-width:834px){.bz{grid-template-columns:1fr 1fr;align-items:start}}
+.box{background:#fff;border-radius:var(--R);box-shadow:var(--sh2);overflow:hidden}
+.box .bh{background:var(--blue);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:12px}
+.box .bh .ic{width:28px;height:28px}
+.box .bh b{font:600 20px/1.2 Onest;display:block}
+.box .bh small{opacity:.85}
+.sched{display:grid;grid-template-columns:auto repeat(3,1fr);gap:6px;padding:18px}
+.sched .c{min-height:52px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:14px;text-align:center;padding:4px;transition:background .3s,color .3s}
+.sched .c.hd{background:transparent;color:var(--mute);min-height:30px;font-size:13px}
+.sched .c.rw{background:transparent;justify-content:start;color:var(--ink2);font-size:13px;padding-right:6px}
+.sched .c.on{background:var(--red);color:#fff}
+.sched .c.on .ic{width:22px;height:22px}
+.instr{display:grid;gap:8px}
+.instr button{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;transition:border-color .2s,background .2s}
+.instr button:hover{border-color:var(--blue);background:var(--blue-l)}
+.instr button.on{border-color:var(--blue);background:var(--blue-l)}
+.instr button .tx{flex:1}
+.instr button b{display:block;font-size:17px}
+.instr button small{color:var(--mute);font-size:14px}
+
+/* dialog */
+.chat{max-width:760px;margin:0 auto;padding:22px 16px}
+@media(min-width:834px){.chat{padding:30px}}
+.msg{display:flex;gap:10px;align-items:flex-end;margin:10px 0}
+.msg .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--blue);color:#fff}
+.msg .av .ic{width:20px;height:20px}
+.msg .bb{background:var(--soft);border-radius:18px 18px 18px 4px;padding:12px 14px;max-width:min(520px,100%);display:flex;gap:10px;align-items:center}
+.msg .bb .tx{flex:1;min-width:0}
+.msg .bb b{display:block;font-weight:600}
+.msg .bb small{display:block;color:var(--mute);font-size:14px}
+.msg.p{flex-direction:row-reverse}
+.msg.p .av{background:var(--peach);color:var(--red-d)}
+.msg.p .bb{background:var(--blue-l);border-radius:18px 18px 4px 18px}
+.msg.hide{display:none}
+.chat .ctl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.notr .msg small{display:none}
+
+/* mistakes */
+.mist{display:grid;gap:14px}
+@media(min-width:834px){.mist{grid-template-columns:repeat(2,1fr)}}
+.mcard{padding:20px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit;display:block}
+.mcard .bad,.mcard .good{display:flex;gap:10px;align-items:flex-start;font-size:18px;font-weight:600}
+.mcard .bad .ic{color:var(--red);width:22px;height:22px;margin-top:3px}
+.mcard .bad s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.mcard .good{color:var(--ink);margin-top:10px;display:none}
+.mcard .good .ic{color:var(--das);width:22px;height:22px;margin-top:3px}
+.mcard .why{display:none;color:var(--ink2);font-size:15px;margin-top:8px;font-weight:400}
+.mcard .hint{color:var(--blue-d);font-size:14px;margin-top:10px;display:flex;align-items:center;gap:6px}
+.mcard.on .good,.mcard.on .why{display:flex}
+.mcard.on .why{display:block}
+.mcard.on .hint{display:none}
+
+/* exceptions */
+.exc .card{padding:22px}
+.exc .card .h3{font-size:22px}
+.exc .card .icirc{margin:0 0 12px;width:56px;height:56px}
+.exc .card .icirc .ic{width:26px;height:26px}
+
+/* exercises */
+.qz{display:grid;gap:16px;max-width:860px;margin:0 auto}
+.qcard{padding:22px}
+.qhead{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:var(--mute);font-size:14px}
+.qhead .num{width:30px;height:30px;font-size:14px}
+.qtype{margin-left:auto;display:inline-flex;align-items:center;gap:6px}
+.qtxt{font:600 19px/1.4 Onest;margin-bottom:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:14px;min-height:46px;padding:8px 16px;font-size:16px;text-align:left;transition:border-color .2s,background .2s,color .2s}
+.opt:hover{border-color:var(--blue);background:var(--blue-l)}
+.opt.ok{background:#E3F6EE;border-color:var(--das);color:#0C6B44}
+.opt.no{background:#FDE8EC;border-color:var(--red);color:var(--red-d)}
+.qin{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qin input{border:1.5px solid var(--line);border-radius:14px;min-height:48px;padding:0 14px;font:600 17px Onest;width:200px;max-width:100%}
+.qin input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.qin input.ok{border-color:var(--das);background:#E3F6EE}
+.qin input.no{border-color:var(--red);background:#FDE8EC}
+.qexp{display:none;margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--soft);font-size:16px}
+.qexp.show{display:block}
+.qexp b.okk{color:var(--das)} .qexp b.nok{color:var(--red)}
+.ordr{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:8px;border:1.5px dashed var(--line);border-radius:14px;margin-bottom:10px}
+.ordr:empty::before{content:"Нажимай на слова по порядку";color:var(--mute);font-size:15px;align-self:center;padding-left:6px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pairs .opt{width:100%}
+.pairs .opt.sel{border-color:var(--blue);background:var(--blue-l)}
+.pairs .opt.done{background:#E3F6EE;border-color:var(--das);color:#0C6B44;pointer-events:none}
+.score{position:sticky;bottom:12px;z-index:5;max-width:860px;margin:18px auto 0;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:var(--sh);padding:10px 18px;display:flex;align-items:center;gap:12px;font-weight:600}
+.score .bar{flex:1;height:8px;border-radius:8px;background:var(--soft);overflow:hidden}
+.score .bar i{display:block;height:100%;width:0;background:var(--das);transition:width .5s}
+
+/* cheat */
+.cheat{display:grid;gap:12px}
+@media(min-width:640px){.cheat{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cheat{grid-template-columns:repeat(3,1fr)}}
+.cheat .card{display:flex;gap:14px;align-items:flex-start;padding:18px}
+.cheat .card .icirc{width:48px;height:48px;margin:0}
+.cheat .card .icirc .ic{width:22px;height:22px}
+.cheat .card b{display:block;font-size:17px}
+.cheat .card span{color:var(--ink2);font-size:15px}
+
+/* outro */
+.outro .blue-panel{text-align:center}
+.outro .blue-panel .h2{color:#fff}
+.outro p{max-width:640px;margin:0 auto 18px;font-size:19px}
+
+/* ===== visual layer v2 ===== */
+.hero-visual{position:relative;display:grid;justify-items:center;z-index:1}
+.hero-photo{display:block;width:100%;max-width:420px;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%;border-radius:26px;border:6px solid rgba(255,255,255,.2);background:#5b97f0}
+.hero-visual .termin{margin-top:-120px;animation:none}
+.floaty{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px 9px 9px;font:600 14px/1 Onest;box-shadow:0 12px 26px rgba(10,30,70,.22);animation:float 5s ease-in-out infinite}
+.floaty .ic{width:28px;height:28px;padding:6px;border-radius:50%;background:var(--blue);color:#fff}
+.floaty.f2 .ic{background:var(--red)} .floaty.f3 .ic{background:var(--peach);color:var(--red-d)}
+.floaty.f1{left:-4px;top:18px} .floaty.f2{right:-6px;top:110px;animation-delay:-1.6s} .floaty.f3{left:4px;top:200px;animation-delay:-3s}
+@media(min-width:834px){.floaty.f1{left:-30px}.floaty.f2{right:-28px}}
+.sec-ic{width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;margin:0 auto 18px;position:relative;box-shadow:inset 0 -6px 0 rgba(0,0,0,.1),0 10px 24px rgba(58,128,236,.25)}
+.sec-ic .ic{width:30px;height:30px;stroke-width:1.8}
+.sec-ic::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--blue);opacity:.35;animation:pul 2.8s ease-out infinite}
+.sec-ic.red{background:var(--red);box-shadow:inset 0 -6px 0 rgba(0,0,0,.1),0 10px 24px rgba(230,43,76,.25)}.sec-ic.red::after{border-color:var(--red)}
+/* marquee bands */
+.bands{position:relative;height:150px;margin:0;overflow:hidden}
+@media(min-width:834px){.bands{height:170px}}
+.band{position:absolute;left:-5%;width:110%;top:38px;background:var(--blue);color:#fff;padding:16px 0;rotate:-2.5deg;white-space:nowrap;overflow:hidden}
+.band.b2{background:var(--peach);color:var(--red-d);top:62px;rotate:2deg;z-index:0}
+.band.b1{z-index:1}
+.track{display:inline-flex;gap:26px;align-items:center;font:600 clamp(22px,3.4vw,34px)/1 Oswald;will-change:transform;animation:mq 30s linear infinite}
+.band.b2 .track{animation-direction:reverse;animation-duration:36s}
+.track .ic{width:24px;height:24px;flex:none;opacity:.85}
+html.gs .track{animation:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* ecg divider */
+.ecg{display:block;width:100%;max-width:var(--max);height:70px;margin:0 auto;padding:0 var(--gut)}
+.ecg path{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.ecg .base{stroke:#E9EDF3}
+/* photo cards in the patient path */
+.pstep{padding:0 0 18px;overflow:hidden}
+.pstep .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--blue-l)}
+.cimg,.bimg,.hero-photo{height:auto}
+.card .cimg,.chat .cimg{max-width:none}
+.pstep .ph img{display:block;width:100%;height:118%;object-fit:cover;transition:scale .5s}
+.pstep:hover .ph img{scale:1.06}
+.pstep .icirc{position:relative;margin:-38px auto 10px;width:76px;height:76px;border:5px solid #fff;z-index:1}
+.pstep .icirc .ic{width:32px;height:32px}
+.pstep .num{z-index:2}
+.pstep .w,.pstep .r,.pstep .exs{padding:0 14px}
+/* after-guide grid (like the reference) */
+.can{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:834px){.can{grid-template-columns:repeat(3,1fr);gap:18px}}
+.can .card{text-align:center;padding:24px 14px}
+.can .icirc{width:88px;height:88px}
+.can .icirc .ic{width:38px;height:38px}
+.can p{margin:0;font-size:16px;line-height:1.35}
+/* photo banners */
+.pban{position:relative;border-radius:var(--R);overflow:hidden;min-height:240px;background:var(--blue-l);box-shadow:var(--sh)}
+.pban img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover}
+.pban .bub2{position:absolute;left:16px;bottom:16px;right:16px;max-width:380px;background:#fff;border-radius:18px 18px 18px 4px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:var(--sh2)}
+.pban .bub2 .tx{flex:1}
+.pban .bub2 b{display:block}
+.pban .bub2 small{color:var(--mute)}
+.split{display:grid;gap:18px;align-items:stretch}
+@media(min-width:834px){.split{grid-template-columns:.85fr 1.15fr}}
+.box .bimg{display:block;width:100%;aspect-ratio:16/7;object-fit:cover}
+.card .cimg{display:block;width:calc(100% + 44px);margin:-22px -22px 16px;aspect-ratio:16/7;object-fit:cover;border-radius:var(--r) var(--r) 0 0}
+.chat .cimg{display:block;width:calc(100% + 32px);margin:-22px -16px 12px;aspect-ratio:16/6;object-fit:cover;border-radius:var(--r) var(--r) 0 0}
+@media(min-width:834px){.chat .cimg{width:calc(100% + 60px);margin:-30px -30px 16px}}
+.figure .scan{position:absolute;left:18px;right:18px;top:18px;height:3px;background:var(--red);border-radius:3px;opacity:.55;animation:scan 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes scan{0%{translate:0 0}50%{translate:0 calc(var(--fh,380px) - 6px)}100%{translate:0 0}}
+.mcard .bad .ic{flex:none}
+.credit{text-align:center;color:var(--mute);font-size:13px;padding:24px var(--gut) 90px}
+/* confetti */
+.conf{position:fixed;inset:0;pointer-events:none;z-index:80;overflow:hidden}
+.conf i{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:fall 2.4s cubic-bezier(.3,.7,.5,1) forwards}
+@keyframes fall{to{translate:var(--dx) 105vh;rotate:var(--r)}}
+
+/* ===== v3: reference layout (Behance "Врач-эксперт") ===== */
+.h2{font-weight:200;font-size:clamp(40px,9.6vw,98px);line-height:1;letter-spacing:.005em;margin-bottom:18px}
+.h2 b{font-weight:inherit;color:inherit}
+.h2.on-blue,.lede.on-blue{color:#fff}
+.lede.on-blue{opacity:.92}
+.note img{width:34px;height:34px;flex:none}
+.i3{width:78px;height:78px;border-radius:50%;background:var(--blue);display:grid;place-items:center;position:relative;margin:0 0 14px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.08)}
+.i3 img{width:64px;height:64px;translate:7px -7px;filter:drop-shadow(0 6px 8px rgba(10,30,70,.22))}
+.i3.red{background:var(--red)}
+.i3.big{width:104px;height:104px;margin:0 auto 16px}
+.i3.big img{width:88px;height:88px;translate:9px -9px}
+.i3 em{position:absolute;top:-2px;left:-4px;min-width:30px;height:30px;border-radius:15px;background:var(--red);color:#fff;font:600 14px/30px Onest;font-style:normal;text-align:center;padding:0 7px;z-index:1}
+.corner3d{position:absolute;right:-10px;top:-34px;width:88px;height:auto;rotate:10deg;filter:drop-shadow(0 10px 12px rgba(10,30,70,.2));pointer-events:none;z-index:2}
+@media(max-width:520px){.corner3d{width:64px;top:-26px;right:-4px}}
+/* hero2 */
+.hero2{padding:28px 0 30px;overflow:hidden}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center}
+.giant{font:200 clamp(92px,25vw,300px)/.86 Oswald,sans-serif;color:var(--navy);text-align:center;letter-spacing:-.01em;margin:0;white-space:nowrap;position:relative;z-index:0}
+.giant span{display:inline-block}
+.photo-wrap{position:relative;z-index:1;width:min(330px,74vw);margin-top:-14%}
+.doc{display:block;width:100%;height:auto}
+.cta-mid{position:absolute;left:50%;bottom:24%;translate:-50% 0;white-space:nowrap;z-index:3}
+.cta-mid:hover{translate:-50% 0}
+.rbadge{position:absolute;z-index:2;width:98px;height:98px;border-radius:50%;background:#fff;box-shadow:var(--sh2);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.1;transition:scale .25s}
+.rbadge:hover{scale:1.06}
+.rbadge img{width:32px;height:32px;margin-bottom:4px}
+.rbadge b{font:500 15px/1.1 Oswald;color:var(--navy)}
+.rbadge small{font-size:11px;color:var(--mute)}
+.rb1{left:0;top:30%} .rb2{right:0;top:30%}
+.lead-l{font-size:19px;line-height:1.4;text-align:center;max-width:420px;margin:20px auto 0;color:var(--ink2)}
+.lead-l b{color:var(--ink)}
+.scards{display:grid;gap:10px;width:100%;max-width:420px;margin-top:14px}
+.sc{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #EDF0F5;border-radius:16px;padding:12px 14px;box-shadow:var(--sh);font-size:15px;transition:translate .25s,box-shadow .25s}
+.sc:hover{translate:0 -3px;box-shadow:var(--sh2)}
+.sc img{width:34px;height:34px;flex:none}
+.dbub{position:absolute;z-index:3;left:-14%;top:38%;width:220px;background:#fff;border-radius:18px 18px 18px 4px;padding:10px 12px;display:flex;gap:8px;align-items:center;box-shadow:var(--sh2);font-size:14px}
+.dbub .tx{flex:1}.dbub b{display:block}.dbub small{color:var(--mute)}
+@media(min-width:834px){
+  .stage{display:block;min-height:690px}
+  .giant{position:absolute;left:0;right:0;top:0}
+  .photo-wrap{position:absolute;left:50%;bottom:0;translate:-50% 0;width:410px;margin:0}
+  .rbadge{width:118px;height:118px}.rbadge img{width:40px;height:40px}.rbadge b{font-size:18px}.rbadge small{font-size:12px}
+  .rb1{left:15%;top:250px}.rb2{right:15%;top:250px}
+  .lead-l{position:absolute;left:0;top:430px;width:300px;text-align:left;margin:0;font-size:21px}
+  .scards{position:absolute;right:0;top:410px;width:290px;margin:0}
+  .dbub{width:240px}
+}
+@media(min-width:1200px){.rb1{left:18%}.rb2{right:18%}}
+/* intro blue panel */
+.intro{padding-top:20px}
+.hero-box .mega{font:700 clamp(36px,7.6vw,76px)/1 Oswald,sans-serif;color:#fff;letter-spacing:-.005em}
+.hero-box .mega .pc{color:var(--peach);display:block}
+.hero .sub img,.intro .sub img{width:30px;height:30px;flex:none}
+.intro .sub{display:flex;gap:12px;align-items:flex-start;margin:20px 0 26px;font-size:clamp(17px,2vw,20px);max-width:560px}
+.objs{position:relative;padding:40px 0 10px;display:grid;justify-items:center}
+.objs>img{position:absolute;filter:drop-shadow(0 16px 18px rgba(10,30,70,.28));animation:float 6s ease-in-out infinite;z-index:2}
+.objs .o1{width:120px;left:-6px;top:-4px;rotate:-12deg}
+.objs .o2{width:84px;right:0;top:0;animation-delay:-2s}
+.objs .o3{width:90px;right:4px;bottom:-24px;rotate:18deg;animation-delay:-4s}
+.objs .termin{animation:none;margin-top:60px}
+.termin .th img{width:46px;height:46px}
+@media(min-width:834px){.objs .o1{width:150px;left:-40px;top:-30px}.objs .o3{right:-30px}}
+/* route tiles with dashed arrows */
+.route-row{grid-template-columns:repeat(2,1fr);gap:30px 18px}
+@media(min-width:640px){.route-row{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.route-row{grid-template-columns:repeat(5,1fr)}}
+.stop{position:relative}
+.stop .ring{width:116px;height:116px;background:#fff;box-shadow:0 14px 34px rgba(22,44,84,.1)}
+.stop .ring img{width:66px;height:66px;filter:drop-shadow(0 6px 8px rgba(10,30,70,.18));transition:scale .3s}
+.stop:hover .ring img{scale:1.12}
+.stop .num{top:-2px;left:-2px;width:34px;height:34px;font-size:16px}
+.stop b{font-size:17px}
+.stop::after{content:"";position:absolute;top:68px;left:calc(50% + 70px);width:calc(100% - 122px);border-top:2px dashed #BFC8D6}
+@media(max-width:639px){.stop:nth-child(2n)::after{display:none}}
+@media(min-width:640px) and (max-width:999px){.stop:nth-child(3n)::after{display:none}}
+@media(min-width:1000px){.stop:nth-child(5n)::after{display:none}}
+.stop:last-child::after{display:none}
+.rtline{display:none}
+/* blue panel with white result cards */
+.bp-res{padding:34px var(--gut) 30px}
+@media(min-width:834px){.bp-res{padding:56px 48px 48px}}
+.bp-res .legend span{border-color:transparent;color:var(--ink)}
+@media(max-width:833px){.dbub{display:none}}
+@media(min-width:834px){.stage{min-height:780px}.photo-wrap{width:372px}.lead-l{top:470px}.scards{top:450px}.rb1,.rb2{top:300px}}
+.objs .o1{top:auto;bottom:-30px;left:-10px}
+@media(min-width:834px){.objs .o1{top:auto;bottom:-40px;left:-50px}}
+.pcard .e3d{width:82px}.pcard .exs{padding-right:80px}
+.path{gap:16px}
+.pcard{background:#fff;border-radius:var(--r);padding:20px 20px 18px;position:relative;min-height:200px;transition:translate .25s,box-shadow .25s;box-shadow:0 10px 26px rgba(10,30,70,.12)}
+.pcard:hover{translate:0 -4px;box-shadow:0 18px 38px rgba(10,30,70,.2)}
+.pcard .num{position:absolute;top:16px;right:16px}
+.pcard .w{font:600 22px/1.2 Onest;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-right:44px}
+.pcard .r{color:var(--mute);font-size:15px;margin:4px 0 12px}
+.pcard .exs{font-size:15px;color:var(--ink2);padding-right:96px}
+.pcard .exs b{color:var(--ink)}
+.pcard .e3d{position:absolute;right:10px;bottom:10px;width:96px;height:auto;filter:drop-shadow(0 10px 12px rgba(10,30,70,.2));transition:scale .3s,rotate .3s}
+.pcard:hover .e3d{scale:1.08;rotate:-6deg}
+/* "program" panel */
+.prog-panel{padding:22px var(--gut) 28px}
+@media(min-width:834px){.prog-panel{padding:40px}}
+.pp-card{background:#fff;border-radius:22px;padding:16px;display:grid;gap:16px;color:var(--ink)}
+@media(min-width:834px){.pp-card{grid-template-columns:1fr 1fr;padding:22px;align-items:center}}
+.pp-l .thin{font:200 clamp(32px,5vw,52px)/1.05 Oswald;color:var(--navy);margin:6px 0 14px}
+.pp-objs{display:flex;gap:6px;align-items:flex-end}
+.pp-objs img{width:31%;max-width:120px;height:auto;filter:drop-shadow(0 10px 12px rgba(10,30,70,.2))}
+.pp-objs img:nth-child(2){translate:0 -14px}
+.pp-r{background:var(--blue);border-radius:18px;padding:22px;color:#fff}
+.rl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+.rl li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.rl img{width:22px;height:22px;flex:none;margin-top:1px}
+.pp-cols{display:grid;gap:22px;margin-top:26px}
+@media(min-width:834px){.pp-cols{grid-template-columns:1fr 1fr;gap:40px}}
+.wlist .ex{border-top-color:rgba(255,255,255,.22)}
+.wlist .ex .d{color:#fff}.wlist .ex .r{color:rgba(255,255,255,.75)}
+.wlist .say{background:rgba(255,255,255,.18);color:#fff}
+.wlist .say:hover{background:#fff;color:var(--blue-d)}
+/* misc 3D placements */
+.fcard .fa img{width:62px;height:62px;filter:drop-shadow(0 6px 8px rgba(10,30,70,.18))}
+.msg .av{background:var(--blue-l);width:44px;height:44px}
+.msg .av img{width:34px;height:34px}
+.msg.p .av{background:var(--peach-l)}
+.sched .c.on img{width:28px;height:28px}
+.cheat .card .e3{width:52px;height:52px;flex:none;filter:drop-shadow(0 6px 8px rgba(10,30,70,.18))}
+.cheat .card{align-items:center}
+.box .bh img{width:40px;height:40px}
+.score img{width:26px;height:26px}
+.story .i3{margin-bottom:16px}
+.can{gap:16px}
+.can .card{padding:26px 16px 22px}
+.can p{font-size:17px;font-weight:500}
+
+/* ===== punctuation guide (Dias English) ===== */
+.pcard{color:var(--ink)}
+[lang=en]{hyphens:manual;-webkit-hyphens:manual}
+.giant-s{font-size:clamp(52px,15.6vw,200px);line-height:.95}
+.pw-dias{width:min(290px,66vw);margin-top:-6%}
+@media(min-width:834px){.pw-dias{width:330px;margin:0}.stage{min-height:740px}}
+.rbi{width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;margin-bottom:6px}
+.rbi .ic{width:20px;height:20px}
+@media(max-width:833px){.rbi{width:30px;height:30px}.rbi .ic{width:16px;height:16px}}
+.sci{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 26px/1 Oswald;flex:none;padding-bottom:4px}
+.sub-ic{width:28px!important;height:28px!important;color:var(--peach);flex:none;margin-top:2px}
+.glyph{position:absolute;z-index:2;width:84px;height:84px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font:700 54px/1 Oswald;box-shadow:0 16px 30px rgba(10,30,70,.25);animation:float 6s ease-in-out infinite}
+.glyph.g1{left:-6px;bottom:-26px;color:var(--red)}
+.glyph.g2{right:0;top:0;animation-delay:-2s;width:70px;height:70px;font-size:44px}
+.glyph.g3{right:10px;bottom:-30px;animation-delay:-4s;width:64px;height:64px;font-size:40px;background:var(--peach);color:var(--red-d)}
+@media(min-width:834px){.glyph.g1{left:-40px}.glyph.g3{right:-24px}}
+.termin.essay{margin-top:60px}
+.eh{width:46px;height:46px;border-radius:12px;background:var(--blue-l);color:var(--blue-d);display:grid;place-items:center;flex:none}
+.eh .ic{width:24px;height:24px}
+s.red{color:var(--red);text-decoration-color:var(--red);text-decoration-thickness:3px;font-weight:800}
+.story-split{display:grid;gap:18px;align-items:start}
+@media(min-width:834px){.story-split{grid-template-columns:.9fr 1.1fr}}
+.sphoto{margin:0;position:relative}
+.sphoto img{display:block;width:100%;height:auto;border-radius:var(--R);box-shadow:var(--sh2)}
+.sphoto figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:var(--sh)}
+.story .grid{gap:14px}
+.story .card{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:start;padding:18px}
+.story .card .i3{grid-row:span 2;width:56px;height:56px;margin:0}
+.story .card .q,.story .card p:last-child{grid-column:2;margin:0}
+.i3>.ic{width:30px;height:30px;color:#fff;stroke-width:1.9}
+.i3.big>.ic{width:42px;height:42px}
+.story .card .i3>.ic{width:26px;height:26px}
+.i3 b{font:600 30px/1 Oswald;color:#fff}
+.marks{display:grid;gap:16px}
+@media(min-width:834px){.marks{grid-template-columns:repeat(3,1fr)}}
+.mk2 .bigg{position:absolute;right:16px;top:4px;font:700 92px/1 Oswald;color:var(--blue);opacity:.9}
+.mk2 .w{padding-right:70px}
+.mk2 .ex{padding:10px 0}
+.mnote{font-size:14px;color:var(--mute);margin:8px 0 0}
+.splitter{padding:26px 20px 20px;text-align:center}
+.sp-text{font:600 clamp(19px,2.6vw,27px)/1.6 Onest;max-width:900px;margin:0 auto}
+.sp-text .sep{color:var(--red);font-weight:800}
+.sp-text.cut .sep{color:var(--das)}
+.sp-ru{color:var(--mute);margin:12px auto 0;max-width:760px}
+.crule .i3{width:52px;height:52px;margin-bottom:12px}
+.crule .i3 b{font-size:24px}
+.cr-why{color:var(--ink2);font-size:15px}
+.crule .d{font-size:17px}
+.placer{padding:26px 18px 20px;text-align:center}
+.pl-sent{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px;font:600 clamp(20px,2.8vw,28px)/1.4 Onest;max-width:900px;margin:0 auto}
+.pw{padding:4px 2px}
+.gap{border:0;background:transparent;width:22px;min-height:44px;border-radius:8px;display:inline-grid;place-items:center;transition:background .2s;position:relative;padding:0}
+.gap::after{content:"";position:absolute;left:50%;bottom:8px;width:6px;height:6px;border-radius:50%;background:#C9D3E2;translate:-50% 0;transition:opacity .2s}
+.gap span{font:800 30px/1 Oswald;color:var(--blue);opacity:0;transform:translateY(-4px);transition:opacity .2s}
+.gap:hover{background:var(--blue-l)}
+.gap.on span,.gap.good span,.gap.extra span,.gap.miss span{opacity:1}
+.gap.on::after,.gap.good::after,.gap.extra::after,.gap.miss::after{opacity:0}
+.gap.good span{color:var(--das)}
+.gap.extra span{color:var(--red);text-decoration:line-through}
+.gap.miss{background:#FDE8EC}.gap.miss span{color:var(--red)}
+.pl-ru{color:var(--mute);margin:10px 0 0}
+.pl-res{margin:14px auto 0;max-width:720px;min-height:24px}
+.pl-res b.okk{color:var(--das)}.pl-res b.nok{color:var(--red)}
+.oxford{padding:24px 18px;text-align:center}
+.ox-sent{font:600 clamp(19px,2.6vw,26px)/1.5 Onest;margin:18px 0 12px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+.ox-viz{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;min-height:90px;align-items:center}
+.oxb{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:10px 20px;border-radius:999px;background:var(--blue);color:#fff;font:600 18px/1.2 Onest}
+.oxb.big{background:var(--red);border-radius:24px;padding:14px 26px}
+.oxb small{font-size:14px;opacity:.9;margin-top:4px}
+.ox-ru{color:var(--ink2);max-width:640px;margin:12px auto 0}
+#ruTable .cm{display:inline-block;color:var(--red);font-weight:800;transition:scale .4s cubic-bezier(.5,1.6,.5,1),opacity .4s,max-width .4s;max-width:12px;overflow:hidden;vertical-align:baseline}
+#ruTable.fixed .cm{scale:0;opacity:0;max-width:0}
+.qglyphs{display:flex;gap:10px;align-items:flex-end}
+.qglyphs span{width:86px;height:86px;border-radius:50%;background:var(--blue-l);color:var(--blue);display:grid;place-items:center;font:700 66px/1 Oswald;padding-top:24px}
+.qglyphs span:nth-child(2){background:var(--peach-l);color:var(--red);translate:0 -12px;padding-top:0;padding-bottom:16px}
+.rl li>.ic{width:20px;height:20px;color:var(--peach);flex:none;margin-top:2px}
+.numgrid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.numgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.numgrid{grid-template-columns:repeat(4,1fr)}}
+.ncard{text-align:center;padding:26px 14px 18px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.nbig{font:600 clamp(26px,3vw,32px)/1.2 Oswald;color:var(--navy);min-height:44px;flex-wrap:wrap;justify-content:center}
+.nlab{color:var(--ink2);font-size:15px;margin:0}
+.big-sym{font:700 28px/1 Oswald!important;text-align:center!important}
+.note>.ic{width:24px;height:24px;color:var(--red);flex:none;margin-top:2px}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+<symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+<symbol id="i-git-merge" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></symbol>
+<symbol id="i-eraser" viewBox="0 0 24 24"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></symbol>
+<symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+<symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></symbol>
+<symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></symbol>
+<symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><line x1="4" x2="20" y1="9" y2="9"/><line x1="4" x2="20" y1="15" y2="15"/><line x1="10" x2="8" y1="3" y2="21"/><line x1="16" x2="14" y1="3" y2="21"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+</defs></svg>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Dias<span class="dt">&nbsp;English</span></a>
+    <span class="sp"></span>
+    <details class="toc">
+      <summary class="pill" aria-label="Разделы"><svg class="ic"><use href="#i-map"/></svg><span class="lbl">Разделы</span></summary>
+      <nav class="menu" id="tocMenu"></nav>
+    </details>
+    <a class="btn sm" href="#platform">Курс A0-C1</a>
+    
+    <i class="prog" id="prog"></i>
+  </div>
+</header>
+<main>
+
+<!-- HERO -->
+<section class="hero2" id="start">
+  <i class="rings r1"></i><i class="rings r2"></i>
+  <div class="wrap">
+    <div class="stage">
+      <h1 class="giant giant-s" lang="en">Punctuation</h1>
+      <div class="rbadge rb1"><span class="rbi"><svg class="ic"><use href="#i-clock"/></svg></span><b>12 минут</b><small>на весь гайд</small></div>
+      <div class="rbadge rb2"><span class="rbi"><svg class="ic"><use href="#i-headphones"/></svg></span><b>озвучка</b><small>у примеров</small></div>
+      <div class="photo-wrap pw-dias">
+        <img class="doc" src="media/dias.webp" alt="Диас у Колизея в Риме" width="502" height="923" fetchpriority="high">
+        <a class="btn cta-mid" href="#intro">Начать гайд <svg class="ic"><use href="#i-arrow-down"/></svg></a>
+        <div class="dbub"><span class="tx"><b lang="en">I think that you're right.</b><small>Я думаю, что ты прав. Запятой нет.</small></span><button class="say" data-say="I think that you're right." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      </div>
+      <p class="lead-l">Запятые, точки и кавычки по-английски. <b>Правил меньше, чем в русском</b>, зато лишнюю запятую видно сразу</p>
+      <div class="scards">
+        <div class="sc"><span class="sci">,</span><span><b>Где запятая не нужна</b> хотя по-русски стоит</span></div>
+        <div class="sc"><span class="sci">"</span><span><b>Кавычки, даты, числа</b> по-английски</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section id="intro" class="intro">
+  <div class="wrap">
+    <div class="hero-box">
+      <i class="ring2"></i><i class="ring3"></i>
+      <div>
+        <h2 class="mega">В русском запятая на каждом шагу. <span class="pc">В английском её надо заслужить.</span></h2>
+        <p class="sub"><svg class="ic sub-ic"><use href="#i-pen-line"/></svg><span>Разбираем всё, что ставится в конце и в середине предложения: точку, вопрос, восклицание, запятую, кавычки, даты и числа. Примеры из Рима, универа и футбола.</span></p>
+        <div class="ctas">
+          <a class="btn white" href="#story">Читать по порядку</a>
+          <a class="btn" href="#platform">Курс Dias English</a>
+          
+        </div>
+        <div class="meta">
+          <span><svg class="ic"><use href="#i-graduation-cap"/></svg> A2-B2</span>
+          <span><svg class="ic"><use href="#i-layers"/></svg> 60+ примеров</span>
+          <span><svg class="ic"><use href="#i-trophy"/></svg> 10 упражнений</span>
+        </div>
+      </div>
+      <div class="objs">
+        <span class="glyph g1">,</span><span class="glyph g2">?</span><span class="glyph g3">!</span>
+        <div class="termin essay">
+          <div class="th"><span class="eh"><svg class="ic"><use href="#i-file-text"/></svg></span><div><b lang="en">Essay draft</b><small>Global Humanities · комментарий преподавателя</small></div></div>
+          <div class="bub"><span class="tx"><b lang="en">I think<s class="red">,</s> that Rome is beautiful.</b><small>Перед that запятая не нужна</small></span><button class="say" data-say="I think that Rome is beautiful." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+          <div class="bub me"><span class="tx"><b lang="en">The lecture was long<span class="cs">,</span> so I left early.</b><small>Два полных предложения и so: запятая нужна</small></span><button class="say" data-say="The lecture was long, so I left early." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 1. STORY -->
+<section class="story" id="story">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Моё первое эссе на английском</h2>
+    <p class="lede">Красной ручки на полях было больше, чем текста. Расскажу, чтобы у вас её было меньше.</p>
+    <div class="story-split">
+      <figure class="sphoto rv"><img src="media/dias-study.webp" alt="Диас у окна с книгой и ноутбуком" width="900" height="675" loading="lazy"><figcaption>Рим, вечер перед дедлайном</figcaption></figure>
+      <div class="grid stg">
+        <article class="card"><span class="i3"><svg class="ic"><use href="#i-pen-line"/></svg></span><p class="q" lang="en">I think, that...</p><p>Пишу как в школе. Преподаватель обводит запятую красным. Потом вторую. Потом третью. К концу страницы ручка у неё почти пустая.</p></article>
+        <article class="card"><span class="i3 red"><svg class="ic"><use href="#i-link"/></svg></span><p class="q" lang="en">Run-on sentence</p><p>Хочу звучать умно. Склеиваю четыре мысли запятыми. Получается одно предложение на полстраницы. На полях одно слово: run-on.</p></article>
+        <article class="card"><span class="i3"><svg class="ic"><use href="#i-quote"/></svg></span><p class="q">Ёлочки</p><p>Цитирую профессора и ставлю кавычки-ёлочки, как в русском. В английском их нет. Только "такие". Узнал это из комментария под своей же цитатой.</p></article>
+      </div>
+    </div>
+    <p class="punch rv">Вывод простой. По-русски запятая стоит по правилам. По-английски по смыслу. Меньше запятых, больше точек.</p>
+  </div>
+</section>
+
+<!-- CAN -->
+<section id="can">
+  <div class="wrap">
+    <h2 class="h2">После гайда ты</h2>
+    <div class="can stg">
+      <div class="card"><span class="i3 big"><svg class="ic"><use href="#i-scissors"/></svg></span><p>Режешь длинное предложение точкой там, где русский ставит запятую</p></div>
+      <div class="card"><span class="i3 big red"><svg class="ic"><use href="#i-git-merge"/></svg></span><p>Знаешь, когда запятая перед and, but и so нужна</p></div>
+      <div class="card"><span class="i3 big"><svg class="ic"><use href="#i-eraser"/></svg></span><p>Пишешь I think that и не ставишь лишнюю запятую</p></div>
+      <div class="card"><span class="i3 big"><svg class="ic"><use href="#i-quote"/></svg></span><p>Оформляешь прямую речь и кавычки</p></div>
+      <div class="card"><span class="i3 big red"><svg class="ic"><use href="#i-calendar-check"/></svg></span><p>Пишешь даты и числа по-английски</p></div>
+      <div class="card"><span class="i3 big"><svg class="ic"><use href="#i-mail"/></svg></span><p>Отправляешь письмо преподавателю и не перечитываешь каждую запятую</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTE -->
+<section id="route">
+  <i class="rings r2"></i>
+  <div class="wrap">
+    <h2 class="h2">Твой путь по гайду</h2>
+    <div class="route-row" id="routeRow"></div>
+    <div class="center mt"><a class="btn" href="#story">Начать с первого шага</a></div>
+    <div class="rtline"><i id="rtFill"></i></div>
+  </div>
+</section>
+
+<!-- 2. END MARKS -->
+<section id="end">
+  <div class="wrap">
+    <div class="blue-panel bp-res">
+      <h2 class="h2 on-blue">Точка, вопрос, восклицание</h2>
+      <p class="lede on-blue">Три знака, которыми заканчивается любое предложение. Пробела перед ними нет, после них есть.</p>
+      <div class="marks stg" id="marks"></div>
+    </div>
+    <div class="note"><svg class="ic"><use href="#i-lightbulb"/></svg><span>Точку британцы называют <b lang="en">full stop</b>, американцы <b lang="en">period</b>. Знак один, названий два. Как football и soccer.</span></div>
+  </div>
+</section>
+
+<!-- 3. LONG SENTENCES -->
+<section id="long">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Длинное предложение режь точкой</h2>
+    <p class="lede">По-русски можно склеить четыре мысли запятыми. В английском это ошибка, у неё даже есть имя: comma splice. Нажми "Разрезать" и посмотри, как запятые становятся точками.</p>
+    <div class="card splitter rv" id="splitter">
+      <div class="sp-text" lang="en" id="spText"></div>
+      <p class="sp-ru" id="spRu"></p>
+      <div class="kctl"><button class="btn sm" id="spBtn">Разрезать <svg class="ic"><use href="#i-scissors"/></svg></button><button class="pill" id="spNext">Другой пример</button><button class="say" id="spSay" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+    </div>
+    <div class="note"><svg class="ic"><use href="#i-lightbulb"/></svg><span>Правило на глаз: больше двух мыслей в предложении, ставь точку. Если мысли связаны, можно оставить запятую, но тогда после неё нужен союз: <b lang="en">and, but, so, or</b>.</span></div>
+  </div>
+</section>
+
+<!-- 4. COMMA -->
+<section id="comma">
+  <i class="rings r2"></i>
+  <div class="wrap">
+    <h2 class="h2">Запятая: 6 случаев</h2>
+    <p class="lede">В русском правил запятой десятки. В английском хватит шести. Всё остальное решает смысл и пауза при чтении вслух.</p>
+    <div class="grid g3 stg" id="commaRules"></div>
+
+    <h3 class="h3 center mt">Поставь запятые сам</h3>
+    <p class="center" style="color:var(--ink2);max-width:640px;margin:0 auto 18px">Нажимай на промежутки между словами, и там появится запятая. Потом проверь.</p>
+    <div class="card placer rv" id="placer">
+      <div class="pl-sent" lang="en" id="plSent"></div>
+      <p class="pl-ru" id="plRu"></p>
+      <div class="kctl"><button class="btn sm" id="plCheck">Проверить</button><button class="pill" id="plNext">Следующее <svg class="ic"><use href="#i-arrow-right"/></svg></button></div>
+      <p class="pl-res" id="plRes" aria-live="polite"></p>
+    </div>
+
+    <h3 class="h3 center mt">Оксфордская запятая</h3>
+    <div class="card oxford rv" id="oxford">
+      <div class="center"><div class="seg" id="oxSeg"><button class="on" data-m="0">Без неё</button><button data-m="1">С ней</button></div></div>
+      <p class="ox-sent" lang="en" id="oxSent"></p>
+      <div class="ox-viz" id="oxViz"></div>
+      <p class="ox-ru" id="oxRu"></p>
+    </div>
+    <div class="card qcard mt" data-q="mini1"></div>
+  </div>
+</section>
+
+<!-- 5. RUSSIAN HABIT -->
+<section id="ru">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Русская привычка: запятая перед that</h2>
+    <p class="lede">Самая частая ошибка русскоязычных. Перед "что", "где", "который" рука сама ставит запятую. В английском перед that, where, if и who её чаще всего нет.</p>
+    <div class="lanes">
+      <div class="card lane rv">
+        <div class="lab"><span class="num">RU</span> По-русски</div>
+        <div class="sent"><span class="tok">Я думаю</span><span class="tok p">,</span><span class="tok v">что</span><span class="tok">он прав</span></div>
+        <p class="lit">Запятая перед "что" обязательна.</p>
+      </div>
+      <div class="card lane rv">
+        <div class="lab"><span class="num">EN</span> По-английски</div>
+        <div class="sent"><span class="tok" lang="en">I think</span><span class="tok v" lang="en">that</span><span class="tok" lang="en">he is right.</span></div>
+        <p class="lit">Запятой нет. that можно даже выкинуть: I think he is right.</p>
+      </div>
+    </div>
+    <div class="center mt" style="margin-bottom:18px"><div class="seg" id="ruSeg"><button class="on" data-m="0">Как пишут по-русски</button><button data-m="1">Как надо</button></div></div>
+    <div class="wtable" id="ruTable">
+      <div class="wrow head"><span>Фраза</span><span>Перевод</span><span>Почему</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. QUOTES -->
+<section id="quotes">
+  <div class="wrap">
+    <div class="blue-panel prog-panel rv">
+      <div class="pp-card">
+        <div class="pp-l"><p class="thin">Прямая речь и кавычки</p><div class="qglyphs"><span>"</span><span>,</span><span>"</span></div></div>
+        <div class="pp-r"><p class="h3" style="color:#fff">Три правила:</p>
+          <ul class="rl"><li><svg class="ic"><use href="#i-check"/></svg>кавычки только "такие", ёлочек нет</li><li><svg class="ic"><use href="#i-check"/></svg>слова автора отделяет запятая</li><li><svg class="ic"><use href="#i-check"/></svg>точка и запятая стоят внутри кавычек (американский вариант)</li></ul>
+        </div>
+      </div>
+      <div class="pp-cols">
+        <div><p class="h3" style="color:#fff">Сначала автор:</p><div class="wlist" id="q1"></div></div>
+        <div><p class="h3" style="color:#fff">Сначала цитата:</p><div class="wlist" id="q2"></div></div>
+      </div>
+    </div>
+    <div class="note"><svg class="ic"><use href="#i-lightbulb"/></svg><span>В британских текстах часто ставят одинарные кавычки: <b lang="en">'Run faster,' my coach said.</b> Это тоже правильно. Выбери один вариант и держись его во всём тексте.</span></div>
+  </div>
+</section>
+
+<!-- 7. NUMBERS -->
+<section id="numbers">
+  <i class="rings r2"></i>
+  <div class="wrap">
+    <h2 class="h2">Даты и числа</h2>
+    <p class="lede">Тут английский всё делает наоборот. Где у нас запятая, у них точка. Где у нас пробел, у них запятая. Переключи и смотри, как меняются знаки.</p>
+    <div class="center" style="margin-bottom:18px"><div class="seg" id="numSeg"><button class="on" data-m="0">По-русски</button><button data-m="1">По-английски</button></div></div>
+    <div class="numgrid stg" id="numGrid"></div>
+    <div class="note"><svg class="ic"><use href="#i-triangle-alert"/></svg><span>Британцы пишут дату как мы: <b lang="en">15 December 2025</b>, без запятой. Американцы ставят месяц первым и запятую перед годом: <b lang="en">December 15, 2025</b>. А 05/06 в Америке это 6 мая. Проверено на одном перенесённом созвоне.</span></div>
+  </div>
+</section>
+
+<!-- 8. MISTAKES -->
+<section id="mistakes">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Где ошибаются русскоязычные</h2>
+    <p class="lede">Сначала найди ошибку сам. Потом нажми на карточку. Все шесть я в своё время сделал лично, некоторые не по одному разу.</p>
+    <div class="mist stg" id="mist"></div>
+  </div>
+</section>
+
+<!-- 9. EXCEPTIONS -->
+<section id="exceptions" class="exc">
+  <i class="rings r2"></i>
+  <div class="wrap">
+    <h2 class="h2">Исключения и подвохи</h2>
+    <p class="lede">Английский любит подкладывать маленькие мины. В пунктуации их немного, но они есть.</p>
+    <div class="grid g3 stg" id="excList"></div>
+  </div>
+</section>
+
+<!-- 10. PRACTICE -->
+<section id="practice">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Практика: 10 заданий</h2>
+    <p class="lede">Разные типы: выбрать, вписать, собрать фразу, найти пару. После каждого ответа разбор, почему так.</p>
+    <div class="qz" id="qz"></div>
+    <div class="score" id="score"><svg class="ic"><use href="#i-trophy"/></svg><span id="scTxt">0 из 10</span><span class="bar"><i id="scBar"></i></span></div>
+  </div>
+</section>
+
+<!-- CHEAT -->
+<section id="cheat">
+  <div class="wrap">
+    <div class="blue-panel bp-res">
+      <h2 class="h2 on-blue">Шпаргалка в карман</h2>
+      <p class="lede on-blue">Сохрани скриншот. Открой перед тем, как отправить эссе или письмо.</p>
+      <div class="cheat stg" id="cheatList"></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<style>
+.plat{padding-top:40px}
+.author{display:grid;gap:20px;align-items:center;margin-top:10px}
+@media(min-width:834px){.author{grid-template-columns:.9fr 1.1fr;gap:36px}}
+.author figure{margin:0;position:relative}
+.author figure img{display:block;width:100%;height:auto;border-radius:var(--R);box-shadow:var(--sh2)}
+.author .sign{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:16px;padding:10px 14px;box-shadow:var(--sh2);font-size:14px;line-height:1.3}
+.author .sign b{display:block;font-size:16px}
+.author .facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.author .facts span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:var(--blue-l);color:var(--blue-d);font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.author .facts span:hover{background:var(--blue);color:#fff}
+.anam{display:grid;gap:18px;margin-top:40px}
+@media(min-width:834px){.anam{grid-template-columns:1.1fr .9fr;align-items:stretch}}
+.chk{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:10px;transition:border-color .2s,background .2s}
+.chk:hover{border-color:var(--blue);background:var(--blue-l)}
+.chk .bx{width:26px;height:26px;border-radius:8px;border:2px solid #C9D3E2;display:grid;place-items:center;flex:none;color:#fff;transition:background .2s,border-color .2s}
+.chk .bx .ic{width:16px;height:16px;opacity:0}
+.chk.on{border-color:var(--blue);background:var(--blue-l)}
+.chk.on .bx{background:var(--blue);border-color:var(--blue)}
+.chk.on .bx .ic{opacity:1}
+.diag{background:var(--blue);color:#fff;border-radius:var(--R);padding:26px;display:flex;flex-direction:column;gap:12px}
+.diag .h3{color:#fff}
+.diag .meter{height:10px;border-radius:10px;background:rgba(255,255,255,.2);overflow:hidden}
+.diag .meter i{display:block;height:100%;width:0;background:var(--peach);transition:width .5s}
+.diag .res{font:600 20px/1.35 Onest;margin:0}
+.diag small{opacity:.88;font-size:15px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.counters .card{text-align:center;padding:22px 10px}
+.counters .count{font:600 clamp(36px,6vw,58px)/1 Oswald;color:var(--blue);display:block;margin-bottom:6px}
+.counters small{color:var(--ink2);font-size:14px;display:block}
+.shots{display:grid;gap:16px;margin-top:24px}
+@media(min-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.shots{grid-template-columns:repeat(3,1fr)}.shots .bw.wide{grid-column:span 2;grid-row:span 2}}
+.bw{background:#fff;border-radius:16px;box-shadow:var(--sh);overflow:hidden;border:1px solid var(--line);transition:translate .25s,box-shadow .25s;margin:0}
+.bw:hover{translate:0 -4px;box-shadow:var(--sh2)}
+.bw .bar3{display:flex;gap:6px;align-items:center;padding:9px 12px;background:var(--soft);border-bottom:1px solid var(--line)}
+.bw .bar3 i{width:9px;height:9px;border-radius:50%;background:#D5DAE2}
+.bw .bar3 i:first-child{background:#F3A6B3}
+.bw .bar3 span{margin-left:8px;font-size:12px;color:var(--mute);background:#fff;border-radius:6px;padding:3px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--soft)}
+.bw figcaption{padding:12px 14px;font-size:15px;color:var(--ink2)}
+.bw figcaption b{display:block;color:var(--ink);font-size:16px}
+.feat{display:grid;gap:14px;margin-top:24px}
+@media(min-width:640px){.feat{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat .card .i3{width:60px;height:60px;margin-bottom:12px}
+.feat .card .i3 .ic{width:26px;height:26px}
+.ielts{display:grid;gap:18px;align-items:center;margin-top:40px}
+@media(min-width:834px){.ielts{grid-template-columns:1fr 1fr}}
+.crit{display:grid;gap:10px}
+.crit div{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;transition:border-color .2s}
+.crit div:hover{border-color:var(--blue)}
+.crit div.hit{border-color:var(--red);background:#FFF1F3}
+.crit div b{font-weight:600}
+.crit div span{color:var(--mute);font-size:13px;text-align:right}
+.tariffs{display:grid;gap:18px;margin-top:20px;align-items:stretch}
+@media(min-width:834px){.tariffs{grid-template-columns:1fr 1fr}}
+.tcard{background:var(--blue);color:#fff;border-radius:var(--R);box-shadow:var(--sh2);padding:28px 24px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.pbox{position:relative;width:150px;height:120px;margin:4px auto 12px}
+.pbox .fr{position:absolute;left:0;bottom:0;width:118px;height:98px;background:#fff;border-radius:6px;color:var(--blue-d);display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 14px 24px rgba(10,30,70,.25)}
+.pbox .fr b{font:700 26px/1 Oswald}.pbox .fr small{font-size:10px;opacity:.85;margin-top:4px}
+.pbox .tp{position:absolute;left:8px;bottom:98px;width:118px;height:18px;background:#EAF2FE;transform:skewX(-45deg);transform-origin:0 100%;border-radius:4px 4px 0 0}
+.pbox .sd{position:absolute;left:118px;bottom:0;width:18px;height:98px;background:#C9DCF8;transform:skewY(-45deg);transform-origin:0 100%;border-radius:0 4px 4px 0}
+.tt{font:700 clamp(22px,2.6vw,28px)/1.15 Onest;margin:0}
+.ts{color:var(--peach);font-weight:600;font-size:15px;margin:0}
+.tl2{list-style:none;padding:0;margin:8px 0;display:grid;gap:10px;text-align:left;font-size:15px;width:100%}
+.tl2 li{display:flex;gap:10px;align-items:flex-start}
+.tl2 li .ic{width:20px;height:20px;flex:none;color:var(--peach);margin-top:2px}
+.tl2 li b{font-weight:600}
+.tsum{font:700 60px/1 Oswald}
+.tcard .btn{width:100%;background:#fff;color:var(--red)}
+.tcard .btn:hover{background:var(--peach-l)}
+.tcard .pill{width:100%;background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.tcard .pill:hover{background:rgba(255,255,255,.12);color:#fff}
+.qban{display:grid;background:#fff;border-radius:var(--R);box-shadow:var(--sh);overflow:hidden;border:1px solid #EDF0F5}
+.qban .qb-img{position:relative;min-height:240px}
+.qban .qb-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.qb-r{padding:24px}
+.dock{position:fixed;left:50%;bottom:12px;translate:-50% 140%;z-index:60;width:min(560px,calc(100% - 24px));background:#fff;border:1px solid var(--line);box-shadow:var(--sh2);border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;transition:translate .4s}
+.dock.show{translate:-50% 0}
+.dock .tx{flex:1;font-size:15px;line-height:1.25}
+.dock .tx b{display:block}
+.dock .btn{min-height:46px;padding:0 20px;font-size:12px}
+</style>
+
+<section class="plat" id="platform">
+  <i class="rings r1"></i>
+  <div class="wrap">
+    <h2 class="h2">Это одна тема из моего курса</h2>
+    <p class="lede">Пунктуацию ты прошёл за 12 минут. В Dias English так разобраны все уровни от A0 до C1: грамматика, слова по темам и разговорная практика. Всё в Notion, по порядку.</p>
+
+    <div class="author">
+      <figure class="rv"><img src="media/dias-coffee.webp" alt="Диас с чашкой кофе в Риме" width="900" height="1200" loading="lazy"><span class="sign"><b>Диас</b>автор Dias English</span></figure>
+      <div>
+        <p class="h3">Привет, я Диас</p>
+        <p>Я из аула Казыгурт. Потом НИШ, теперь Sapienza в Риме, программа Global Humanities. Все пары, эссе и экзамены у меня на английском.</p>
+        <p>Курс я собрал как карту, которой мне самому не хватало: что учить сегодня, что завтра и где потренировать разговор.</p>
+        <div class="facts"><span><svg class="ic"><use href="#i-graduation-cap"/></svg> IELTS 7.5</span><span><svg class="ic"><use href="#i-map-pin"/></svg> Sapienza, Рим</span><span><svg class="ic"><use href="#i-layers"/></svg> A0-C1 в одном курсе</span></div>
+      </div>
+    </div>
+
+    <div class="anam">
+      <div>
+        <h3 class="h3">Что из этого про тебя?</h3>
+        <p style="color:var(--ink2)">Отметь честно. Никто не увидит.</p>
+        <div id="anam">
+          <button class="chk"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Пишешь письмо преподавателю или работодателю и перечитываешь каждую запятую по три раза.</span></button>
+          <button class="chk"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Учишь по роликам из ленты. Тем много, порядка нет, через неделю половина забыта.</span></button>
+          <button class="chk"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Правила понимаешь, а заговорить с человеком страшно. Практиковаться не с кем.</span></button>
+          <button class="chk"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Не знаешь, какой у тебя уровень и какая тема должна быть следующей.</span></button>
+        </div>
+      </div>
+      <div class="diag" aria-live="polite">
+        <span class="i3" style="background:var(--peach);color:var(--red-d);margin:0"><svg class="ic"><use href="#i-clipboard-list"/></svg></span>
+        <p class="h3">Что делать</p>
+        <div class="meter"><i id="anMeter"></i></div>
+        <p class="res" id="anRes">Отметь пункты слева.</p>
+        <small>Нужна система: темы по порядку, слова по ситуациям и место, где можно говорить. Это и есть курс.</small>
+      </div>
+    </div>
+
+    <div class="counters">
+      <div class="card"><span class="count" data-to="6">0</span><small>уровней: A0, A1, A2, B1, B2, C1</small></div>
+      <div class="card"><span class="count" data-to="7.5" data-dec="1">0</span><small>IELTS у автора курса</small></div>
+      <div class="card"><span class="count" data-to="30" data-suf=" €">0</span><small>один раз, доступ навсегда</small></div>
+    </div>
+
+    <h3 class="h3 center mt">Как курс выглядит внутри</h3>
+    <p class="center" style="color:var(--ink2);margin:0 auto">Настоящие экраны Dias English в Notion.</p>
+    <div class="shots stg">
+      <figure class="bw wide"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Дорожная карта</span></div><img src="media/en-pl-roadmap.webp" alt="Экран курса: дорожная карта по неделям" loading="lazy" width="1600" height="1000"><figcaption><b>Дорожная карта по неделям</b>Что делать каждый день: этапы и недели от A0 до A1. Решать, что учить сегодня, не нужно.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Грамматика</span></div><img src="media/en-pl-tobe.webp" alt="Экран курса: урок грамматики" loading="lazy" width="1600" height="1000"><figcaption><b>Урок грамматики</b>Одна тема на странице: правило, таблица, примеры и практика с Gemini.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Комиксы</span></div><img src="media/en-pl-comic.webp" alt="Экран курса: объяснение с комиксом" loading="lazy" width="1600" height="1000"><figcaption><b>Объяснения с картинками</b>Правило показано комиксом и примерами, дальше упражнения.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Лексика</span></div><img src="media/en-pl-lexika.webp" alt="Экран курса: лексика по темам с фото" loading="lazy" width="1600" height="1000"><figcaption><b>Лексика по темам с фото</b>Рабочий день, семья, еда, путешествия: слова собраны по ситуациям.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Gemini</span></div><img src="media/en-pl-gemini.webp" alt="Экран курса: разговорная практика с Gemini" loading="lazy" width="1600" height="1000"><figcaption><b>Разговорная практика с Gemini</b>Готовые ситуации: кафе, документы, город. Говоришь с ИИ как с собеседником.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · Привычки</span></div><img src="media/en-pl-habits.webp" alt="Экран курса: трекер привычек" loading="lazy" width="1600" height="1000"><figcaption><b>Трекер привычек</b>Отмечаешь чтение, аудирование, письмо и говорение по дням.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · B2-C1</span></div><img src="media/en-pl-home-b2.webp" alt="Экран курса: главная уровня B2-C1" loading="lazy" width="1600" height="1000"><figcaption><b>Главная уровня</b>Навигация, фильмы, ютуб, подкасты, книги и таймер занятия.</figcaption></figure>
+      <figure class="bw"><div class="bar3"><i></i><i></i><i></i><span>Dias English · A2-B1</span></div><img src="media/en-pl-home-a2.webp" alt="Экран курса: раздел уровня A2-B1" loading="lazy" width="1600" height="1000"><figcaption><b>Свой раздел на каждый уровень</b>У каждого уровня свои грамматика, лексика и подборка.</figcaption></figure>
+    </div>
+
+    <div class="ielts">
+      <div>
+        <h3 class="h3">При чём тут IELTS</h3>
+        <p>В IELTS Writing пунктуацию проверяют внутри критерия Grammatical Range and Accuracy. Это четверть оценки за письмо. Лишние запятые и склеенные предложения там видно с первого абзаца.</p>
+        <p style="color:var(--ink2)">Я сдал на 7.5. В курсе грамматика идёт по порядку, чтобы к письменной части ты подошёл с чистыми предложениями.</p>
+      </div>
+      <div class="crit">
+        <div><b>Task Achievement</b><span>ответ на задание</span></div>
+        <div><b>Coherence and Cohesion</b><span>логика и связки</span></div>
+        <div><b>Lexical Resource</b><span>словарный запас</span></div>
+        <div class="hit"><b>Grammatical Range and Accuracy</b><span>грамматика и пунктуация</span></div>
+      </div>
+    </div>
+
+    <h2 class="h2 mt" id="price" style="margin-top:70px">Варианты участия</h2>
+    <div class="tariffs">
+      <div class="tcard">
+        <div class="pbox"><i class="tp"></i><i class="sd"></i><div class="fr"><b>A0-C1</b><small>Dias English</small></div></div>
+        <p class="tt">Dias English</p><p class="ts">весь курс от A0 до C1 в Notion</p>
+        <ul class="tl2">
+          <li><svg class="ic"><use href="#i-route"/></svg><span><b>Дорожная карта</b> по неделям и уровням</span></li>
+          <li><svg class="ic"><use href="#i-book-open"/></svg><span><b>Грамматика</b> по порядку, с комиксами и примерами</span></li>
+          <li><svg class="ic"><use href="#i-layers"/></svg><span><b>Лексика по темам</b> с фото</span></li>
+          <li><svg class="ic"><use href="#i-message-circle"/></svg><span><b>Разговор с Gemini</b> в готовых ситуациях</span></li>
+          <li><svg class="ic"><use href="#i-calendar-check"/></svg><span><b>Трекер привычек</b> и календарь</span></li>
+        </ul>
+        <span class="tsum">30 €</span>
+        <a class="btn" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить Dias English</a>
+        <span class="pill">Один раз, доступ навсегда</span>
+      </div>
+      <div class="qban">
+        <div class="qb-img"><img src="media/dias-study.webp" alt="Диас за учёбой у окна" width="900" height="675" loading="lazy"></div>
+        <div class="qb-r"><p class="tt" style="color:var(--blue-d);font-size:clamp(22px,2.6vw,28px)">Не знаешь, с какого уровня начать?</p><p style="color:var(--ink2)">Напиши мне в WhatsApp. Расскажи, что уже знаешь, и я подскажу, с какой части курса начать.</p><a class="btn" href="https://wa.me/message/IX7YNJVXVIL4I1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-message-circle"/></svg> Написать Диасу в WhatsApp</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="dock" id="dock" aria-hidden="true"><span class="tx"><b>Dias English за 30 €</b>один раз, доступ навсегда</span><a class="btn" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener" tabindex="-1">Купить</a></div>
+
+
+<p class="credit">Гайд Dias English. Фото: Диас, Рим.</p>
+</main>
+<script>
+function xInit(){
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var G=(window.gsap&&window.ScrollTrigger&&!RM)?gsap:null;
+if(G){gsap.registerPlugin(ScrollTrigger); if(window.SplitText) gsap.registerPlugin(SplitText); document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true});}
+function I(n){return '<svg class="ic"><use href="#i-'+n+'"/></svg>'}
+function mk(s){return s.replace(/\[\[(.+?)\]\]/g,'<span class="cs">$1</span>')}
+function plain(s){return s.replace(/\[\[(.+?)\]\]/g,'$1').replace(/<[^>]+>/g,'')}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;')}
+function sayBtn(t){return '<button class="say" data-say="'+esc(plain(t))+'" aria-label="Озвучить">'+I('volume-2')+'</button>'}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function whenVisible(el,on,off,th){if(!el)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?on&&on():off&&off()})},{threshold:th||0.25});io.observe(el)}
+function auto(el,fn,ms){var t=null,stop=false;if(RM)return function(){stop=true};whenVisible(el,function(){if(stop||t)return;t=setInterval(fn,ms)},function(){clearInterval(t);t=null});return function(){stop=true;clearInterval(t);t=null}}
+
+/* ---------- speech (English, never autoplay) ---------- */
+var enVoice=null, hasTTS='speechSynthesis' in window;
+function pickVoice(){try{var v=speechSynthesis.getVoices();enVoice=v.find(function(x){return /^en(-|_)GB/i.test(x.lang)})||v.find(function(x){return /^en(-|_)US/i.test(x.lang)})||v.find(function(x){return /^en/i.test(x.lang)})||null}catch(e){}}
+if(hasTTS){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else{document.documentElement.classList.add('nosay')}
+var curBtn=null;
+function say(text,btn){if(!hasTTS)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang=enVoice?enVoice.lang:'en-GB';if(enVoice)u.voice=enVoice;u.rate=.92;
+  if(curBtn)curBtn.classList.remove('talk');curBtn=btn||null;if(btn)btn.classList.add('talk');
+  u.onend=u.onerror=function(){if(btn)btn.classList.remove('talk')};speechSynthesis.speak(u)}catch(e){}}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-say]');if(!b)return;e.stopPropagation();say(b.getAttribute('data-say'),b)},true);
+
+/* ---------- route + toc ---------- */
+var ROUTE=[['story','Зачем','первое эссе','pen-line'],['end','Конец','. ? !','flag'],['long','Длинные','comma splice','scissors'],['comma','Запятая','6 случаев','git-merge'],['ru','Привычка','that без запятой','eraser'],['quotes','Кавычки','прямая речь','quote'],['numbers','Числа','даты и цифры','calendar-check'],['mistakes','Ошибки','6 частых','circle-x'],['exceptions','Подвохи','исключения','triangle-alert'],['practice','Практика','10 заданий','trophy']];
+$('#routeRow').innerHTML=ROUTE.map(function(r,i){return '<a class="stop" href="#'+r[0]+'"><span class="ring"><span class="num">'+(i+1)+'</span>'+I(r[3])+'</span><b>'+r[1]+'</b><small>'+r[2]+'</small></a>'}).join('');
+$('#tocMenu').innerHTML=ROUTE.map(function(r,i){return '<a href="#'+r[0]+'"><span class="num">'+(i+1)+'</span>'+r[1]+'</a>'}).join('')+'<a href="#platform"><span class="num">+</span>Курс Dias English</a>';
+$$('#tocMenu a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});
+document.addEventListener('click',function(e){var d=$('.toc');if(d.open&&!d.contains(e.target))d.removeAttribute('open')});
+
+/* ---------- end marks ---------- */
+var MARKS=[['.','full stop / period','точка',[['I study at Sapienza.','Я учусь в Сапиенце.'],['The lecture starts at nine.','Лекция начинается в девять.']],'Ставится в конце обычного предложения.'],['?','question mark','вопросительный знак',[['Are you coming to the match?','Ты придёшь на матч?'],['Where is the library?','Где библиотека?']],'Только в прямом вопросе. В косвенном точка: I asked where the library was.'],['!','exclamation mark','восклицательный знак',[['We won!','Мы выиграли!'],['What a goal!','Вот это гол!']],'В эссе и в письме преподавателю почти не ставится.']];
+$('#marks').innerHTML=MARKS.map(function(m){return '<div class="pcard mk2"><span class="bigg">'+m[0]+'</span><div class="w" lang="en">'+m[1]+'</div><div class="r">'+m[2]+'</div>'+m[3].map(function(x){return '<div class="ex"><span class="tx"><span class="d" lang="en">'+x[0]+'</span><span class="r">'+x[1]+'</span></span>'+sayBtn(x[0])+'</div>'}).join('')+'<p class="mnote">'+m[4]+'</p></div>'}).join('');
+
+/* ---------- letter flip ---------- */
+function buildFlip(el,a,b){var n=Math.max(a.length,b.length),h='';for(var i=0;i<n;i++){h+='<span class="ch"><span class="a">'+(a[i]&&a[i]!==' '?a[i]:'&nbsp;')+'</span><span class="b">'+(b[i]&&b[i]!==' '?b[i]:'&nbsp;')+'</span></span>'}el.innerHTML=h;el.setAttribute('aria-label',a);
+  $$('.ch',el).forEach(function(c,i){c.style.transitionDelay=(i*45)+'ms'})}
+
+/* ---------- splitter: comma splice -> full stops ---------- */
+var SPL=[[['Tomorrow I have an exam at Sapienza','it starts at nine','I still have two chapters to read','I will need a lot of coffee'],'Завтра у меня экзамен в Сапиенце, он в девять, мне ещё читать две главы, кофе понадобится много.'],[['We played a match on Sunday','it was raining','we lost two to one','the coach was not happy'],'В воскресенье мы играли матч, шёл дождь, мы проиграли 2:1, тренер был недоволен.'],[['I moved to Rome last year','everything was new','I did not know anyone','now I have a lot of friends'],'Я переехал в Рим в прошлом году, всё было новым, я никого не знал, теперь у меня много друзей.']];
+var si=0,spOn=false,spText=$('#spText'),spBtn=$('#spBtn');
+function capFirst(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function lowFirst(s){return s.charAt(0)==='I'&&(s.charAt(1)===' '||s.length===1)?s:s.charAt(0).toLowerCase()+s.slice(1)}
+function splText(on){var p=SPL[si][0];return p.map(function(c,i){return i?(on?capFirst(c):lowFirst(c)):c}).join(on?'. ':', ')+'.'}
+function renderSpl(){var p=SPL[si][0];spText.innerHTML=p.map(function(c,i){if(!i)return '<span>'+c+'</span>';var lo=lowFirst(c),up=capFirst(c);return '<span class="flip sep"></span> <span><span class="flip f1"></span>'+c.slice(1)+'</span>'}).join('')+'<span>.</span>';
+  $$('.sep',spText).forEach(function(f){buildFlip(f,',','.')});$$('.f1',spText).forEach(function(f,i){var c=p[i+1];buildFlip(f,lowFirst(c).charAt(0),capFirst(c).charAt(0))});
+  $('#spRu').textContent=SPL[si][1];setSpl(false)}
+function setSpl(on){spOn=on;$$('.flip',spText).forEach(function(f){f.classList.toggle('to',on)});spText.classList.toggle('cut',on);spBtn.firstChild.textContent=on?'Склеить обратно ':'Разрезать ';$('#spSay').setAttribute('data-say',splText(on))}
+var stopSpl=auto($('#splitter'),function(){setSpl(!spOn)},2600);
+spBtn.addEventListener('click',function(){stopSpl();setSpl(!spOn)});
+$('#spNext').addEventListener('click',function(){stopSpl();si=(si+1)%SPL.length;renderSpl()});
+renderSpl();
+
+/* ---------- comma rules ---------- */
+var CR=[['После вводной части','Last month, I moved to Rome.','В прошлом месяце я переехал в Рим.','Вводное слово или фраза в начале, дальше запятая.','In Italy, dinner starts late.'],['Обращение','Mike, you scored again!','Майк, ты опять забил!','Имя человека отделяем запятыми.','Thank you, Professor.'],['Уточнение в середине','The Colosseum, the symbol of Rome, is always busy.','Колизей, символ Рима, всегда полон людей.','Пояснение берём в запятые, как в скобки.',''],['Перечисление','I bought coffee, a croissant, and water.','Я купил кофе, круассан и воду.','Между однородными словами запятые. Запятая перед and по желанию, о ней ниже.',''],['Два полных предложения','The lecture was long, so I needed a coffee.','Лекция была длинной, поэтому мне нужен был кофе.','Запятая перед and, but, so, or, если с обеих сторон полное предложение.','I like Rome, but the traffic is crazy.'],['Прямая речь','My coach said, "Run faster."','Тренер сказал: "Беги быстрее".','Слова автора отделяем запятой.','']];
+$('#commaRules').innerHTML=CR.map(function(c,i){var hl=function(s){return s.replace(/,/g,'<span class="cs">,</span>')};return '<div class="card crule"><span class="i3"><b>'+(i+1)+'</b></span><p class="h3">'+c[0]+'</p><p class="cr-why">'+c[3]+'</p><div class="ex"><span class="tx"><span class="d" lang="en">'+hl(c[1])+'</span><span class="r">'+c[2]+'</span></span>'+sayBtn(c[1])+'</div>'+(c[4]?'<div class="ex"><span class="tx"><span class="d" lang="en">'+hl(c[4])+'</span></span>'+sayBtn(c[4])+'</div>':'')+'</div>'}).join('');
+
+/* ---------- comma placer ---------- */
+var PL=[[['Mike','you','forgot','your','keys'],[0],[],'.','Майк, ты забыл ключи.','Обращение отделяем запятой: Mike, you forgot your keys.'],[['I','bought','bread','milk','and','eggs'],[2],[3],'.','Я купил хлеб, молоко и яйца.','Перечисление: bread, milk and eggs. Запятая перед and (оксфордская) тоже правильно.'],[['The','match','was','cancelled','so','we','went','for','a','coffee'],[3],[],'.','Матч отменили, поэтому мы пошли на кофе.','Два полных предложения и so между ними: запятая перед so.'],[['Rome','the','capital','of','Italy','is','full','of','tourists'],[0,4],[],'.','Рим, столица Италии, полон туристов.','Уточнение в середине берём в запятые с двух сторон.'],[['I','think','that','English','is','easy'],[],[],'.','Я думаю, что английский простой.','Подвох: запятых нет вообще. Перед that она не нужна.'],[['My','sister','said','"Call','me','tonight."'],[2],[],'','Сестра сказала: "Позвони мне вечером".','Перед прямой речью запятая: My sister said, "Call me tonight."']];
+var pi=0,sel={},plDone=false;
+function renderPl(){var p=PL[pi];sel={};plDone=false;var h='';p[0].forEach(function(w,i){h+='<span class="pw">'+w+'</span>';if(i<p[0].length-1)h+='<button class="gap" data-i="'+i+'" aria-label="Запятая после слова '+w.replace(/"/g,'')+'"><span>,</span></button>'});h+=p[3]?'<span class="pw">'+p[3]+'</span>':'';$('#plSent').innerHTML=h;$('#plRu').textContent=p[4];$('#plRes').innerHTML='';
+  $$('#plSent .gap').forEach(function(g){g.addEventListener('click',function(){if(plDone)return;var i=+g.dataset.i;sel[i]=!sel[i];g.classList.toggle('on',!!sel[i])})})}
+$('#plCheck').addEventListener('click',function(){if(plDone)return;var p=PL[pi],req=p[1],opt=p[2],ok=true;
+  $$('#plSent .gap').forEach(function(g){var i=+g.dataset.i,need=req.indexOf(i)>-1,may=opt.indexOf(i)>-1,on=!!sel[i];g.classList.remove('on');
+    if(need&&on)g.classList.add('good');else if(need&&!on){g.classList.add('miss');ok=false}else if(on&&may)g.classList.add('good');else if(on){g.classList.add('extra');ok=false}});
+  plDone=true;var sent=p[0].map(function(w,i){return w+(req.indexOf(i)>-1?',':'')}).join(' ')+p[3];
+  $('#plRes').innerHTML='<b class="'+(ok?'okk':'nok')+'">'+(ok?'Верно.':'Почти.')+'</b> '+p[5]+' '+sayBtn(sent)});
+$('#plNext').addEventListener('click',function(){pi=(pi+1)%PL.length;renderPl();if(G)gsap.fromTo($$('#plSent .pw'),{y:-30,rotation:function(){return gsap.utils.random(-10,10)}},{y:0,rotation:0,stagger:.05,duration:.5,ease:'back.out(2)'})});
+renderPl();
+
+/* ---------- oxford comma ---------- */
+var OX=[['I love my parents, Messi and Ronaldo.','Без оксфордской запятой выходит, что твои родители это Месси и Роналду. Звучит как мечта, но вряд ли.','<span class="oxb big">my parents<small>= Messi and Ronaldo</small></span>'],['I love my parents, Messi, and Ronaldo.','С запятой перед and три отдельных пункта: родители, Месси и Роналду. Семья отдельно, футбол отдельно.','<span class="oxb">my parents</span><span class="oxb">Messi</span><span class="oxb">Ronaldo</span>']];
+function setOx(m){$$('#oxSeg button').forEach(function(b){b.classList.toggle('on',+b.dataset.m===m)});var o=OX[m];$('#oxSent').innerHTML=o[0].replace(/,/g,'<span class="cs">,</span>')+' '+sayBtn(o[0]);$('#oxViz').innerHTML=o[2];$('#oxRu').textContent=o[1];
+  if(G)gsap.from($$('#oxViz .oxb'),{scale:.5,y:20,stagger:.1,duration:.6,ease:'back.out(2.4)'})}
+var oxm=0,stopOx=auto($('#oxford'),function(){oxm=1-oxm;setOx(oxm)},3600);
+$$('#oxSeg button').forEach(function(b){b.addEventListener('click',function(){stopOx();oxm=+b.dataset.m;setOx(oxm)})});setOx(0);
+
+/* ---------- russian habit table (comma disappears) ---------- */
+var RU=[['I think[[,]] that he is right.','Я думаю, что он прав.','перед that запятой нет'],['I know[[,]] where he lives.','Я знаю, где он живёт.','перед where тоже нет'],['She said[[,]] that she was tired.','Она сказала, что устала.','косвенная речь идёт без запятой'],['I am not sure[[,]] if she will come.','Не уверен, придёт ли она.','перед if запятой нет'],['The book[[,]] that I am reading[[,]] is boring.','Книга, которую я читаю, скучная.','that в значении "который" без запятых']];
+var rt=$('#ruTable');
+RU.forEach(function(r){var d=document.createElement('div');d.className='wrow';var good=r[0].replace(/\[\[,\]\]/g,'');d.innerHTML='<span class="ph" lang="en">'+r[0].replace(/\[\[,\]\]/g,'<span class="cm">,</span>')+' '+sayBtn(good)+'</span><span class="ru">'+r[1]+'</span><span class="mg">'+r[2]+'</span>';rt.appendChild(d)});
+function setRu(m){$$('#ruSeg button').forEach(function(b){b.classList.toggle('on',+b.dataset.m===m)});rt.classList.toggle('fixed',m===1)}
+var rum=0,stopRu=auto(rt,function(){rum=1-rum;setRu(rum)},3000);
+$$('#ruSeg button').forEach(function(b){b.addEventListener('click',function(){stopRu();rum=+b.dataset.m;setRu(rum)})});
+
+/* ---------- quotes ---------- */
+function rows(a){return a.map(function(p){return '<div class="ex"><span class="tx"><span class="d" lang="en">'+p[0]+'</span><span class="r">'+p[1]+'</span></span>'+sayBtn(p[0])+'</div>'}).join('')}
+$('#q1').innerHTML=rows([['My coach said, "Run faster."','Тренер сказал: "Беги быстрее".'],['She asked, "Are you ready?"','Она спросила: "Ты готов?"'],['Dias wrote, "See you at the library."','Диас написал: "Увидимся в библиотеке".']]);
+$('#q2').innerHTML=rows([['"Run faster," my coach said.','"Беги быстрее", сказал тренер.'],['"Are you ready?" she asked.','"Ты готов?" спросила она.'],['"I am late," I said.','"Я опаздываю", сказал я.']]);
+
+/* ---------- numbers ---------- */
+var NUM=[['3,5 км','3.5 km','Дробь: точка вместо запятой','three point five kilometres'],['11 200 000','11,200,000','Тысячи: запятая вместо пробела','eleven million two hundred thousand'],['1 500,50 €','€1,500.50','Цена: всё сразу','one thousand five hundred euros fifty'],['15 декабря 2025','December 15, 2025','Дата в США: запятая перед годом','December fifteenth, twenty twenty-five']];
+$('#numGrid').innerHTML=NUM.map(function(n){return '<div class="card ncard"><span class="nbig flip" lang="en"></span><p class="nlab">'+n[2]+'</p>'+sayBtn(n[3])+'</div>'}).join('');
+$$('#numGrid .nbig').forEach(function(f,i){buildFlip(f,NUM[i][0],NUM[i][1])});
+function setNum(m){$$('#numSeg button').forEach(function(b){b.classList.toggle('on',+b.dataset.m===m)});$$('#numGrid .flip').forEach(function(f){f.classList.toggle('to',m===1)})}
+var nm=0,stopNum=auto($('#numGrid'),function(){nm=1-nm;setNum(nm)},3000);
+$$('#numSeg button').forEach(function(b){b.addEventListener('click',function(){stopNum();nm=+b.dataset.m;setNum(nm)})});
+
+/* ---------- mistakes ---------- */
+var MI=[['I think, that Rome is beautiful.','I think that Rome is beautiful.','Перед that запятая не нужна. Самая частая русская ошибка.'],['I was late, the bus did not come.','I was late. The bus did not come.','Два полных предложения через запятую это comma splice. Ставь точку или союз: I was late because the bus did not come.'],['Thank you Professor.','Thank you, Professor.','Обращение к человеку отделяем запятой.'],['I run 5,5 km every morning.','I run 5.5 km every morning.','В дробях точка. Запятая в английском делит тысячи.'],['He said "I am tired".','He said, "I am tired."','Перед прямой речью запятая, точка внутри кавычек.'],['However I did not go.','However, I did not go.','However в начале предложения отделяют запятой.']];
+$('#mist').innerHTML=MI.map(function(m){return '<button class="card mcard"><span class="bad">'+I('circle-x')+'<span><s lang="en">'+m[0]+'</s></span></span><span class="good">'+I('circle-check')+'<span lang="en">'+m[1]+'</span></span><span class="why">'+m[2]+'</span><span class="hint">'+I('search')+' Где ошибка? Нажми, чтобы проверить</span></button>'}).join('');
+$$('.mcard').forEach(function(c,i){c.addEventListener('click',function(){var o=c.classList.toggle('on');if(o)say(MI[i][1])})});
+
+/* ---------- exceptions ---------- */
+var EX=[['list-checks','Оксфордская запятая по желанию','Запятая перед последним and в перечислении. В американских учебниках её обычно ставят, британские газеты часто нет. Выбери вариант и держи его во всём тексте.','I bought coffee, bread, and milk.'],['clock','Короткое вступление','После короткой вводной запятую можно не ставить: Today I have a lecture. После длинной лучше поставить: After the long lecture yesterday, I went home.','After the long lecture yesterday, I went home.'],['shuffle','However в середине','I wanted to go. However, it rained. Или через точку с запятой: I wanted to go; however, it rained. Одна запятая перед however будет ошибкой.','I wanted to go; however, it rained.'],['lightbulb','which и that','Rome, which I love, is crowded. Это добавка, её можно выкинуть, поэтому запятые. The city that I love is Rome. Без этой части смысл ломается, запятых нет.','Rome, which I love, is crowded.'],['calendar-check','Даты в Британии','15 December 2025 пишут без запятой. Запятая перед годом нужна в американском формате: December 15, 2025.','15 December 2025'],['triangle-alert','Один восклицательный','В эссе и в письме преподавателю ! почти не ставят. А три подряд в официальном письме читаются как крик.','We won!']];
+$('#excList').innerHTML=EX.map(function(x,i){return '<div class="card"><span class="i3'+(i%2?' red':'')+'">'+I(x[0])+'</span><p class="h3">'+x[1]+'</p><p>'+x[2]+'</p>'+sayBtn(x[3])+'</div>'}).join('');
+
+/* ---------- exercises ---------- */
+var Q={
+ mini1:{t:'choice',q:'Нужна ли запятая? The lecture was long ___ so I left early.',o:['Да, нужна','Нет, не нужна'],c:0,x:'С обеих сторон полные предложения: The lecture was long / I left early. Между ними so, значит запятая нужна.',say:'The lecture was long, so I left early.'},
+ p1:{t:'choice',q:'Как написать "Я думаю, что он прав"?',o:['I think that he is right.','I think, that he is right.','I think, that, he is right.'],c:0,x:'Перед that запятая не нужна. Можно и без that: I think he is right.',say:'I think that he is right.'},
+ p2:{t:'tf',q:'В английском перед that всегда ставят запятую.',o:['Правда','Неправда'],c:1,x:'Наоборот: перед that в придаточном запятой нет. Это русская привычка.',say:'I know that you are busy.'},
+ p3:{t:'input',q:'Напиши число по-английски: 2 500 000',a:['2,500,000'],x:'Тысячи в английском делит запятая: 2,500,000.',say:'two and a half million'},
+ p4:{t:'order',q:'Собери фразу "Тренер сказал: Беги быстрее".',w:['said,','My coach','"Run faster."'],a:'My coach said, "Run faster."',x:'Слова автора, запятая, цитата в кавычках, точка внутри.',say:'My coach said, "Run faster."'},
+ p5:{t:'choice',q:'Где запятая на своём месте?',o:['After the long lecture yesterday, I went home.','After the long lecture, yesterday I went home.','After, the long lecture yesterday I went home.'],c:0,x:'Длинная вводная часть заканчивается на yesterday, после неё и ставим запятую.',say:'After the long lecture yesterday, I went home.'},
+ p6:{t:'match',q:'Соедини знак и название.',p:[['.','full stop'],[',','comma'],['?','question mark'],['!','exclamation mark']],x:'Точка у американцев ещё и period.'},
+ p7:{t:'choice',q:'Как исправить "I was tired, I went to bed."?',o:['I was tired. I went to bed.','I was tired I went to bed.','I was, tired I went to bed.'],c:0,x:'Два полных предложения через запятую это comma splice. Ставим точку. Ещё вариант: I was tired, so I went to bed.',say:'I was tired, so I went to bed.'},
+ p8:{t:'input',q:'15 декабря 2025 по-американски (месяц словом):',a:['December 15, 2025'],x:'Месяц, число, запятая, год: December 15, 2025.',say:'December fifteenth, twenty twenty-five'},
+ p9:{t:'choice',q:'Где здесь оксфордская запятая?',o:['I bought coffee, bread, and milk.','I bought coffee, bread and milk.','I bought coffee bread and milk.'],c:0,x:'Оксфордская запятая стоит перед последним and. Второй вариант тоже правильный, просто без неё. Третий без запятых, так нельзя.',say:'I bought coffee, bread, and milk.'},
+ p10:{t:'tf',q:'However в начале предложения отделяют запятой.',o:['Правда','Неправда'],c:0,x:'Да: However, I did not go.',say:'However, I did not go.'}
+};
+var TYPES={choice:['list-checks','выбор'],tf:['circle-check','правда или нет'],input:['file-text','впиши'],order:['shuffle','собери'],match:['puzzle','найди пару']};
+var practice=['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10'],score={},done={};
+$('#qz').innerHTML=practice.map(function(k){return '<div class="card qcard" data-q="'+k+'"></div>'}).join('');
+function finish(card,k,ok){if(done[k])return;done[k]=1;if(practice.indexOf(k)>-1){score[k]=ok;upScore()}var q=Q[k],e=$('.qexp',card);
+  e.innerHTML='<b class="'+(ok?'okk':'nok')+'">'+(ok?'Верно.':'Не совсем.')+'</b> '+q.x+(q.say?' '+sayBtn(q.say):'');e.classList.add('show');if(G)gsap.fromTo(e,{y:10},{y:0,duration:.4,ease:'back.out(2)'})}
+function confetti(){if(RM)return;var c=document.createElement('div');c.className='conf';var cols=['#3A80EC','#E62B4C','#F9C6A4','#139A63','#1C5A93'];for(var i=0;i<70;i++){var p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.background=cols[i%5];p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.setProperty('--r',(Math.random()*720-360)+'deg');p.style.animationDelay=(Math.random()*.6)+'s';c.appendChild(p)}document.body.appendChild(c);setTimeout(function(){c.remove()},3400)}
+var fired=false;
+function upScore(){var n=practice.filter(function(k){return score[k]}).length,a=Object.keys(score).length;$('#scTxt').textContent=n+' из 10'+(a===10?(n>=8?'. Преподаватель доволен.':'. Повтори разделы и попробуй ещё раз.'):'');$('#scBar').style.width=(a*10)+'%';if(a===10&&!fired){fired=true;confetti()}}
+$$('.qcard[data-q]').forEach(function(card){var k=card.dataset.q,q=Q[k],n=practice.indexOf(k)+1,ty=TYPES[q.t];
+  var head='<div class="qhead"><span class="num">'+(n||I('target'))+'</span><span class="qtype">'+I(ty[0])+' '+ty[1]+'</span></div><div class="qtxt">'+q.q+'</div>';
+  var body='';
+  if(q.t==='choice'||q.t==='tf')body='<div class="opts">'+q.o.map(function(o,i){return '<button class="opt" data-i="'+i+'"'+(/[а-я]/i.test(o)?'':' lang="en"')+'>'+o+'</button>'}).join('')+'</div>';
+  if(q.t==='input')body='<div class="qin"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ответ" lang="en"><button class="btn sm">Проверить</button></div>';
+  if(q.t==='order')body='<div class="ordr"></div><div class="opts src">'+shuffle(q.w).map(function(w){return '<button class="opt" lang="en">'+w+'</button>'}).join('')+'</div><div class="opts" style="margin-top:10px"><button class="btn sm chk2">Проверить</button><button class="pill rst">Сбросить</button></div>';
+  if(q.t==='match'){var L=q.p.map(function(p){return p[0]}),R=shuffle(q.p.map(function(p){return p[1]}));body='<div class="pairs">'+L.map(function(l,i){return '<button class="opt l big-sym" data-v="'+esc(l)+'">'+l+'</button><button class="opt r" lang="en" data-v="'+esc(R[i])+'">'+R[i]+'</button>'}).join('')+'</div>'}
+  card.innerHTML=head+body+'<div class="qexp"></div>';
+  if(q.t==='choice'||q.t==='tf')$$('.opt',card).forEach(function(b){b.addEventListener('click',function(){if(done[k])return;var i=+b.dataset.i,ok=i===q.c;b.classList.add(ok?'ok':'no');$$('.opt',card)[q.c].classList.add('ok');finish(card,k,ok)})});
+  if(q.t==='input'){var inp=$('input',card);var chk=function(){if(done[k]||!inp.value.trim())return;var norm=function(s){return s.trim().replace(/\.$/,'').replace(/\s+/g,' ').toLowerCase()};var v=norm(inp.value),ok=q.a.some(function(a){return norm(a)===v});inp.classList.add(ok?'ok':'no');if(!ok)inp.value=inp.value+'  →  '+q.a[0];inp.readOnly=true;finish(card,k,ok)};
+    $('.btn',card).addEventListener('click',chk);inp.addEventListener('keydown',function(e){if(e.key==='Enter')chk()})}
+  if(q.t==='order'){var tgt=$('.ordr',card),src=$('.src',card);card.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b||done[k]||!(b.parentNode===src||b.parentNode===tgt))return;(b.parentNode===src?tgt:src).appendChild(b)});
+    $('.rst',card).addEventListener('click',function(){if(done[k])return;$$('.opt',tgt).forEach(function(b){src.appendChild(b)})});
+    $('.chk2',card).addEventListener('click',function(){if(done[k]||$$('.opt',src).length)return;var s=$$('.opt',tgt).map(function(b){return b.textContent}).join(' ');var ok=s===q.a;$$('.opt',tgt).forEach(function(b){b.classList.add(ok?'ok':'no')});if(!ok)tgt.insertAdjacentHTML('afterend','<p lang="en" style="margin:0 0 8px;font-weight:600">'+q.a+'</p>');finish(card,k,ok)})}
+  if(q.t==='match'){var selm=null,err=0,left=q.p.length;$$('.opt',card).forEach(function(b){b.addEventListener('click',function(){if(done[k]||b.classList.contains('done'))return;
+      if(!selm||selm.classList.contains(b.classList.contains('l')?'l':'r')){if(selm)selm.classList.remove('sel');selm=b;b.classList.add('sel');return}
+      var l=selm.classList.contains('l')?selm:b,r=l===selm?b:selm,ok=q.p.some(function(p){return p[0]===l.dataset.v&&p[1]===r.dataset.v});
+      if(ok){l.classList.add('done');r.classList.add('done');left--;say(r.dataset.v)}else{err++;r.classList.add('no');l.classList.add('no');setTimeout(function(){r.classList.remove('no');l.classList.remove('no')},600)}
+      selm.classList.remove('sel');selm=null;if(!left)finish(card,k,err===0)})})}
+});
+
+/* ---------- cheat ---------- */
+var CS=[['flag','Точка чаще, чем кажется','больше двух мыслей, ставь точку'],['git-merge',', and / , but / , so','если с обеих сторон полное предложение'],['eraser','I think that...','перед that, where, if запятой нет'],['user-round','Mike, ...','обращение в запятых'],['quote','He said, "Hi."','запятая перед цитатой, точка внутри'],['hash','3.5 и 3,500','точка в дробях, запятая в тысячах'],['calendar-check','December 15, 2025','США: запятая перед годом'],['list-checks','A, B, and C','оксфордская запятая по желанию'],['triangle-alert','However, ...','в начале предложения с запятой']];
+$('#cheatList').innerHTML=CS.map(function(c,i){return '<div class="card"><span class="icirc'+(i%3===1?' red':i%3===2?' peach':'')+'">'+I(c[0])+'</span><span><b lang="en">'+c[1]+'</b><span>'+c[2]+'</span></span></div>'}).join('');
+
+/* ---------- ad ---------- */
+var an=$$('#anam .chk');
+function anUpd(){var n=an.filter(function(b){return b.classList.contains('on')}).length,m=$('#anMeter');if(!m)return;m.style.width=(n*25)+'%';
+  $('#anRes').textContent=['Отметь пункты слева.','Одна дыра. Закрывается одной темой в неделю.','Слова и правила есть, нет порядка.','Классика: знания кусками, системы нет.','Всё про тебя. Начни с дорожной карты своего уровня.'][n]}
+an.forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'));anUpd()})});
+function fmt(v,el){var d=+(el.dataset.dec||0);return (d?v.toFixed(d):Math.round(v).toLocaleString('ru-RU'))+(el.dataset.suf||'')}
+$$('.count[data-to]').forEach(function(el){var to=+el.dataset.to,f=false;el.textContent=G?fmt(0,el):fmt(to,el);whenVisible(el,function(){if(f||!G)return;f=true;var o={v:0};gsap.to(o,{v:to,duration:1.5,ease:'power2.out',onUpdate:function(){el.textContent=fmt(o.v,el)}})},null,.6)});
+var dock=$('#dock');
+if(dock){var pl=$('#platform'),pr=$('#price');var dk=function(){var past=pl.getBoundingClientRect().top<innerHeight*.5,r=pr.getBoundingClientRect(),at=r.top<innerHeight&&r.bottom>-600;var s=past&&!at;dock.classList.toggle('show',s);dock.setAttribute('aria-hidden',!s);$('a',dock).tabIndex=s?0:-1};addEventListener('scroll',dk,{passive:true});dk()}
+
+/* ---------- progress ---------- */
+var prog=$('#prog');
+function onScroll(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);prog.style.transform='scaleX('+p+')';
+  var cur=null;ROUTE.forEach(function(r){var el=document.getElementById(r[0]);if(el&&el.getBoundingClientRect().top<innerHeight*.4)cur=r[0]});$$('#tocMenu a').forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+cur)})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- GSAP ---------- */
+if(G){
+  if(window.SplitText){var spl=function(){$$('.h2, .mega').forEach(function(h){var st=new SplitText(h,{type:'words',wordsClass:'wd'});gsap.from(st.words,{yPercent:55,rotation:5,duration:.7,stagger:.06,ease:'back.out(2)',scrollTrigger:{trigger:h,start:'top 88%'}})});ScrollTrigger.refresh()};(document.fonts&&document.fonts.ready)?document.fonts.ready.then(spl):spl()}
+  ScrollTrigger.batch('.rv',{start:'top 90%',onEnter:function(b){gsap.from(b,{y:50,rotation:1.5,duration:.8,stagger:.1,ease:'back.out(1.6)'})},once:true});
+  ScrollTrigger.batch('.stg > *',{start:'top 92%',onEnter:function(b){gsap.from(b,{y:46,scale:.94,duration:.7,stagger:.08,ease:'back.out(1.8)'})},once:true});
+  gsap.from('.doc',{yPercent:12,duration:1.1,ease:'power3.out'});
+  gsap.from('.rbadge',{scale:.3,duration:.8,stagger:.15,delay:.4,ease:'back.out(3)'});
+  gsap.from('.dbub, .cta-mid',{y:30,duration:.7,stagger:.12,delay:.6,ease:'back.out(2)'});
+  gsap.from('.lead-l, .sc',{y:30,duration:.7,stagger:.1,delay:.3,ease:'back.out(1.8)'});
+  gsap.from('.glyph',{scale:.2,rotation:-40,duration:1,stagger:.15,delay:.2,ease:'elastic.out(1,.5)',scrollTrigger:{trigger:'.objs',start:'top 85%'}});
+  gsap.from('.termin',{y:60,rotation:6,duration:1,ease:'back.out(1.7)',scrollTrigger:{trigger:'.objs',start:'top 85%'}});
+  $$('.i3, .stop .ring').forEach(function(c){gsap.from(c,{scale:.4,rotation:-18,duration:.8,ease:'elastic.out(1,.5)',scrollTrigger:{trigger:c,start:'top 92%'}})});
+  $$('.bigg, .qglyphs span').forEach(function(c,i){gsap.from(c,{scale:.3,rotation:i%2?30:-30,duration:.9,ease:'back.out(2.2)',scrollTrigger:{trigger:c,start:'top 92%'}})});
+  addEventListener('load',function(){ScrollTrigger.refresh()});
+}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',xInit);else xInit();
+</script>
+
+</body>
+</html>
